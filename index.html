@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneha Kuppili</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Sneha Kuppili - Designing thoughtful UI/UX experiences by blending cognitive science, visual storytelling, and a human-first approach to technology.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Knewave&family=Lato:wght@300;400;700&family=Lexend:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Rubik+Dirt&family=Sue+Ellen+Francisco&family=Winky+Rough:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        html,
+        body {
+            margin: 0;
+            width: 100%;
+            min-height: 100%;
+            overflow-x: clip;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #0F1E36;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Hero Scroll Wrapper Container */
+        .hero-scroll-wrapper {
+            position: relative;
+            width: 100%;
+            height: calc(100vh + 200px); /* 100vh viewport + 200px spacing transition */
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            text-align: center;
+            padding: 22vh 24px 0;
+            background: linear-gradient(to bottom,
+                    #4993c9 0%,
+                    #4993c9 50%,
+                    #8fc2e3 70%,
+                    #dceef8 85%,
+                    #ffffff 93%,
+                    #ffffff 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 800px;
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: clamp(3.5rem, 7.5vw, 6rem);
+            font-weight: 400;
+            color: #0F1E36;
+            line-height: 1.1;
+            margin-bottom: 2rem;
+            letter-spacing: -0.01em;
+        }
+
+        .hero-title-sneha {
+            font-family: "DM Serif Display", serif;
+        }
+
+        .hero-title-kuppili {
+            font-family: "DM Serif Display", serif;
+        }
+
+        .hero-subtitle {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+            font-weight: 400;
+            color: #0F1E36;
+            line-height: 1.8;
+            max-width: 680px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* Clouds Layer - Static bottom alignment, clear background */
+        .clouds-container {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 3;
+            overflow: visible;
+        }
+
+        .cloud-left {
+            position: absolute;
+            bottom: calc(-8vh - 100px);
+            left: -15vw;
+            width: 133vw;
+            height: 91.2vh;
+            object-fit: contain;
+            object-position: bottom left;
+            opacity: 1;
+            z-index: 4;
+            /* Radial mask to blend edges smoothly */
+            -webkit-mask-image: radial-gradient(ellipse at 30% 100%, black 25%, transparent 75%);
+            mask-image: radial-gradient(ellipse at 30% 100%, black 25%, transparent 75%);
+        }
+
+        .cloud-right {
+            position: absolute;
+            bottom: calc(-10vh - 300px);
+            right: clamp(-1000px, -62vw, -450px);
+            width: 161.25vw;
+            height: 111.8vh;
+            object-fit: contain;
+            object-position: bottom left;
+            /* becomes bottom right when flipped */
+            transform: rotate(17deg);
+            opacity: 1;
+            z-index: 5;
+            /* Radial mask to blend edges smoothly (will mirror with scaleX) */
+            -webkit-mask-image: radial-gradient(ellipse at 30% 100%, black 25%, transparent 75%);
+            mask-image: radial-gradient(ellipse at 30% 100%, black 25%, transparent 75%);
+        }
+
+        /* Navigation Menu */
+        .header-container {
+            position: fixed;
+            top: 2.5vh;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(calc(100% - 48px), 950px);
+            height: 48px;
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(15, 30, 54, 0.12);
+            border-radius: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            z-index: 1000;
+            box-shadow: 0 8px 32px rgba(15, 30, 54, 0.04);
+        }
+
+        .logo-sk {
+            font-family: "DM Serif Display", serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: #0F1E36;
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-item {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #0F1E36;
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-item:hover {
+            opacity: 0.7;
+        }
+
+
+
+        /* Responsive adjust */
+        @media (max-width: 768px) {
+            .hero-scroll-wrapper {
+                padding-top: 15vh;
+            }
+
+            .hero-title {
+                margin-bottom: 1.5rem;
+            }
+
+            .cloud-left {
+                width: 209vw;
+                height: 72.2vh;
+                left: -20vw;
+                bottom: calc(-4vh - 100px);
+            }
+
+            .cloud-right {
+                width: 247.25vw;
+                height: 86vh;
+                right: calc(-20vw - 100px);
+                bottom: calc(-5vh - 70px);
+            }
+
+            .header-container {
+                height: 40px;
+                padding: 0 24px;
+                top: 2vh;
+                border-radius: 20px;
+            }
+
+            .logo-sk {
+                font-size: 1.3rem;
+            }
+
+            .nav-menu {
+                gap: 16px;
+            }
+
+            .nav-item {
+                font-size: 0.85rem;
+            }
+        }
+
+        /* Projects Section */
+        .projects-section {
+            width: min(calc(100% - 48px), 950px);
+            margin-inline: auto;
+            margin-top: 0;
+            text-align: left;
+            background: #ffffff;
+        }
+
+        .project-card {
+            margin-bottom: clamp(100px, 12vw, 160px);
+            width: 100%;
+        }
+
+        .project-card:last-child {
+            margin-bottom: clamp(60px, 8vw, 100px);
+        }
+
+        .project-image-link,
+        .project-title-link {
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+        }
+
+        .project-image-link {
+            display: block;
+            margin-bottom: clamp(24px, 3.5vh, 32px);
+        }
+
+        .project-title-link {
+            display: inline;
+        }
+
+        .project-image-link:hover + .project-title .project-title-link,
+        .project-title-link:hover {
+            color: #4993C9;
+            transition: color 0.2s ease;
+        }
+
+        .project-image-link:focus-visible,
+        .project-title-link:focus-visible {
+            outline: 2px solid #4993C9;
+            outline-offset: 4px;
+            border-radius: 4px;
+        }
+
+        .project-image-link:focus-visible .project-image-placeholder {
+            outline: 2px solid #4993C9;
+            outline-offset: 4px;
+        }
+
+        /* Scroll Reveal for Individual Project Elements */
+        .project-image-placeholder {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+
+        .project-title,
+        .project-role,
+        .project-tags,
+        .project-description {
+            opacity: 0;
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity;
+        }
+
+        .project-image-placeholder.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .project-title.is-visible,
+        .project-role.is-visible,
+        .project-tags.is-visible,
+        .project-description.is-visible {
+            opacity: 1;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .project-image-placeholder,
+            .project-title,
+            .project-role,
+            .project-tags,
+            .project-description {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+
+        .project-image-placeholder {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9.5;
+            max-height: 522px;
+            object-fit: cover;
+            display: block;
+            background-color: #E9E9E9;
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12), 0 6px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: clamp(24px, 3.5vh, 32px); /* 32px space between image and title */
+        }
+
+        .project-title {
+            font-family: "DM Serif Display", serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 400;
+            color: #0F1E36;
+            margin-bottom: clamp(16px, 2.5vh, 20px); /* Space between title and tags */
+            line-height: 1.25;
+            letter-spacing: -0.01em;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: clamp(16px, 2.5vh, 20px); /* 20px between tags and description */
+        }
+
+        .project-tag {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(0.8rem, 1.5vw, 0.88rem);
+            font-weight: 500;
+            color: #4993C9;
+            background-color: #ffffff;
+            border: 1px solid rgba(73, 147, 201, 0.5);
+            border-radius: 100px;
+            padding: 6px 16px;
+        }
+
+        .project-description {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(0.95rem, 2.2vw, 1.15rem);
+            line-height: 1.65;
+            color: #0F1E36;
+        }
+
+        .highlight {
+            background-color: rgba(73, 147, 201, 0.18);
+            color: #0F1E36;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-scroll-wrapper {
+                padding-top: 15vh;
+                height: calc(100vh + 150px);
+            }
+
+            .hero-title {
+                margin-bottom: 1.5rem;
+            }
+
+            .cloud-left {
+                width: 170vw;
+                height: auto;
+                left: -35vw;
+                bottom: -10vh;
+            }
+
+            .cloud-right {
+                width: 220vw;
+                height: auto;
+                right: clamp(-400px, -45vw, -150px);
+                bottom: -12vh;
+            }
+
+            .header-container {
+                height: 40px;
+                padding: 0 24px;
+                top: 2vh;
+                border-radius: 20px;
+            }
+
+            .logo-sk {
+                font-size: 1.3rem;
+            }
+
+            .nav-menu {
+                gap: 16px;
+            }
+
+            .nav-item {
+                font-size: 0.85rem;
+            }
+
+            .projects-section {
+                width: min(calc(100% - 32px), 950px);
+                margin-top: 0;
+            }
+
+            .project-image-placeholder {
+                border-radius: 16px;
+                margin-bottom: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-scroll-wrapper {
+                padding-top: 12vh;
+                height: calc(100vh + 100px);
+            }
+
+            .header-container {
+                width: 95%;
+                padding: 0 16px;
+                height: 38px;
+            }
+
+            .nav-menu {
+                gap: 12px;
+            }
+
+            .nav-item {
+                font-size: 0.8rem;
+            }
+
+            .projects-section {
+                margin-top: 0;
+            }
+
+            .cloud-right {
+                width: 230vw;
+                height: auto;
+                right: clamp(-450px, -50vw, -200px);
+                bottom: -12vh;
+            }
+        }
+
+        /* Footer Section */
+        .footer-section {
+            position: relative;
+            width: 100%;
+            min-height: 140px;
+            padding: 24px 24px;
+            display: flex;
+            align-items: center;
+            box-sizing: border-box;
+
+            background-image: url("footer.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .footer-content {
+            width: min(calc(100% - 48px), 1200px);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 64px;
+            position: relative;
+            z-index: 1;
+            padding: 0 0px;
+        }
+
+        .footer-left-side {
+            flex: 1;
+            text-align: left;
+            margin-left: -80px;
+        }
+
+        .footer-main-title {
+            font-family: "DM Serif Display", serif;
+            font-size: clamp(1.6rem, 3vw, 2.5rem);
+            font-weight: 400;
+            color: #0F1E36;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            margin: 0;
+            text-align: left;
+        }
+
+        .footer-right-side {
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-end;
+            gap: clamp(40px, 6vw, 80px);
+            flex-shrink: 0;
+            margin-right: -80px;
+        }
+
+        .footer-column {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            text-align: right;
+        }
+
+        .footer-heading {
+            font-family: "DM Serif Display", serif;
+            font-size: 1.05rem;
+            font-weight: 400;
+            color: #0F1E36;
+            letter-spacing: 0.04em;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            text-align: right;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: flex-end;
+            text-align: right;
+        }
+
+        .footer-link {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #0F1E36;
+            text-decoration: none;
+            transition: color 0.2s ease, opacity 0.2s ease;
+            display: inline-block;
+            text-align: right;
+        }
+
+        .footer-link:hover {
+            color: #4993C9;
+        }
+
+        @media (max-width: 768px) {
+            .footer-section {
+                min-height: auto;
+                padding: 64px 24px;
+                background-position: center;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 40px;
+            }
+
+            .footer-right-side {
+                width: 100%;
+                justify-content: flex-end;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <header class="header-container">
+        <a href="#" class="logo-sk">SK</a>
+        <nav class="nav-menu">
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#about" class="nav-item">About</a>
+            <a href="https://drive.google.com/file/d/1huQK1gRuXsFKduDU0pnxZFBOSvyxNkhX/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-item">Resume</a>
+        </nav>
+    </header>
+
+    <!-- Hero Scroll Wrapper -->
+    <section class="hero-scroll-wrapper">
+        <div class="hero-content">
+            <h1 class="hero-title"><span class="hero-title-sneha">Sneha</span> <span class="hero-title-kuppili">Kuppili</span></h1>
+            <p class="hero-subtitle">
+                Designing thoughtful UI/UX experiences by blending cognitive science, visual storytelling, and a
+                human-first approach to technology.
+            </p>
+        </div>
+
+        <!-- Clouds Layer (Static, clear background, bottom-aligned) -->
+        <div class="clouds-container">
+            <img src="cloud.png" alt="Cloud Left" class="cloud-left">
+            <img src="cloud2.png" alt="Cloud Right" class="cloud-right">
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+
+            <article class="project-card">
+                <a href="just-in-time.html" class="project-image-link" aria-label="Just in Time for Foster Youth Case Study">
+                    <img src="PICJIT.png" alt="Just in Time for Foster Youth" class="project-image-placeholder">
+                </a>
+                <h2 class="project-title">
+                    <a href="just-in-time.html" class="project-title-link">Just in Time for Foster Youth</a>
+                </h2>
+                <div class="project-tags">
+                    <span class="project-tag">Non-Profit</span>
+                    <span class="project-tag">Accessibility</span>
+                    <span class="project-tag">Mobile</span>
+                    <span class="project-tag">Desktop</span>
+                </div>
+                <p class="project-description">
+                    Redesigned the Just in Time Foster Youth website and mobile experience to help foster youth and donors more easily access resources, <mark class="highlight">improving usability by 35%</mark>.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <a href="speakeasy.html" class="project-image-link" aria-label="SpeakEasy Case Study">
+                    <img src="speakeasypic.png?v=3" alt="Speakeasy" class="project-image-placeholder">
+                </a>
+                <h2 class="project-title">
+                    <a href="speakeasy.html" class="project-title-link">Speakeasy</a>
+                </h2>
+                <div class="project-tags">
+                    <span class="project-tag">Designathon</span>
+                    <span class="project-tag">Gamification</span>
+                    <span class="project-tag">Accessibility</span>
+                </div>
+                <p class="project-description">
+                    Speakeasy is a gamified speech therapy platform designed to help people who stutter build speaking confidence through interactive voice-based games.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <img src="khan.png?v=2" alt="Khan Academy" class="project-image-placeholder">
+                <h2 class="project-title">Khan Academy</h2>
+                <div class="project-tags">
+                    <span class="project-tag">Website Redesign</span>
+                    <span class="project-tag">User Testing</span>
+                    <span class="project-tag">Market Research</span>
+                </div>
+                <p class="project-description">
+                    Redesigned the Khan Academy website over a 10-week project by conducting market research, user testing, and developing a new design system to improve the user experience.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <img src="ota.png?v=2" alt="Out the Archive Showcase Site" class="project-image-placeholder">
+                <h2 class="project-title">Out the Archive Showcase Site</h2>
+                <div class="project-tags">
+                    <span class="project-tag">Figma</span>
+                    <span class="project-tag">Framer</span>
+                    <span class="project-tag">CMS</span>
+                </div>
+                <p class="project-description">
+                    Designed a showcase website for Out the Archive, creating an engaging space to highlight projects while maintaining the organization’s existing brand identity and visual style.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <img src="entsol pic.png?v=2" alt="Enterprise Solutions" class="project-image-placeholder">
+                <h2 class="project-title">Enterprise Solutions</h2>
+                <div class="project-tags">
+                    <span class="project-tag">Website Redesign</span>
+                    <span class="project-tag">UX Research</span>
+                    <span class="project-tag">Corporate</span>
+                </div>
+                <p class="project-description">
+                    Redesigned the Enterprise Solutions website to help users easily explore services and access information, resulting in a <mark class="highlight">75% improvement in usability</mark>.
+                </p>
+        </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="footer-content">
+            <!-- Left Hand Side -->
+            <div class="footer-left-side">
+                <h2 class="footer-main-title">Thank you for stopping by ⋅°❀⋆.ೃ࿔*:･</h2>
+            </div>
+
+            <!-- Right Hand Side (Contact Me & Navigation side by side) -->
+            <div class="footer-right-side">
+                <!-- Column 1: Contact Me -->
+                <div class="footer-column">
+                    <h3 class="footer-heading">Contact Me</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com/in/snehakuppili" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+                        <li><a href="mailto:snehakuppili0@gmail.com" class="footer-link">Email</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Navigation -->
+                <div class="footer-column">
+                    <h3 class="footer-heading">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="#projects" class="footer-link">Projects</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="https://drive.google.com/file/d/1huQK1gRuXsFKduDU0pnxZFBOSvyxNkhX/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Parallax Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cloudLeft = document.querySelector('.cloud-left');
+            const cloudRight = document.querySelector('.cloud-right');
+            const prefersReducedMotion = window.matchMedia(
+                '(prefers-reduced-motion: reduce)'
+            );
+
+            let ticking = false;
+
+            function updateParallax() {
+                if (prefersReducedMotion.matches) {
+                    cloudLeft.style.transform = 'none';
+                    cloudRight.style.transform = 'rotate(17deg)';
+                } else {
+                    const offsetLeft = window.scrollY * -0.4;
+                    const offsetRight = window.scrollY * -0.3;
+
+                    cloudLeft.style.transform = `translate3d(0, ${offsetLeft}px, 0)`;
+                    cloudRight.style.transform = `translate3d(0, ${offsetRight}px, 0) rotate(17deg)`;
+                }
+
+                ticking = false;
+            }
+
+            function requestParallaxUpdate() {
+                if (!ticking) {
+                    requestAnimationFrame(updateParallax);
+                    ticking = true;
+                }
+            }
+
+            window.addEventListener(
+                'scroll',
+                requestParallaxUpdate,
+                { passive: true }
+            );
+
+            prefersReducedMotion.addEventListener(
+                'change',
+                requestParallaxUpdate
+            );
+
+            updateParallax();
+
+            // Scroll Reveal Animation for Individual Project Elements (Animate Only Once)
+            const revealElements = document.querySelectorAll(
+                '.project-image-placeholder, .project-title, .project-role, .project-tags, .project-description'
+            );
+
+            if (prefersReducedMotion.matches || !('IntersectionObserver' in window)) {
+                revealElements.forEach(el => el.classList.add('is-visible'));
+            } else {
+                const observerOptions = {
+                    root: null,
+                    rootMargin: '0px 0px -30px 0px',
+                    threshold: 0.1
+                };
+
+                const revealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, observerOptions);
+
+                revealElements.forEach(el => revealObserver.observe(el));
+            }
+        });
+    </script>
+
+</body>
+
+</html>
