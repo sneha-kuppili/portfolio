@@ -589,6 +589,153 @@
                 gap: 40px;
             }
         }
+
+        /* About Section & Polaroid Carousel */
+        .about-section {
+            background-color: #4993C9;
+            color: #ffffff;
+            padding: clamp(60px, 9vh, 110px) clamp(24px, 5vw, 80px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-container {
+            max-width: 1150px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(40px, 6vw, 80px);
+            align-items: center;
+        }
+
+        /* Photo Stack Wrapper */
+        .about-photo-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
+
+        .about-photo-stack {
+            position: relative;
+            width: min(100%, 420px);
+            aspect-ratio: 4 / 3.4;
+            margin: 0 auto;
+        }
+
+        /* Polaroid Cards */
+        .polaroid-card {
+            position: absolute;
+            width: min(72%, 290px);
+            background: #ffffff;
+            padding: 10px 10px 38px 10px;
+            border-radius: 14px;
+            box-shadow: 0 16px 36px rgba(15, 30, 54, 0.2), 0 4px 10px rgba(15, 30, 54, 0.08);
+            top: 50%;
+            left: 50%;
+            transform-origin: center center;
+            transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), z-index 0.4s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            user-select: none;
+            will-change: transform;
+        }
+
+        .polaroid-card:hover {
+            box-shadow: 0 20px 42px rgba(15, 30, 54, 0.28), 0 6px 14px rgba(15, 30, 54, 0.14);
+        }
+
+        .polaroid-img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+            background-color: #f1f5f9;
+            pointer-events: none;
+        }
+
+        /* Carousel Navigation Buttons */
+        .about-carousel-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin-top: clamp(20px, 4vh, 32px);
+        }
+
+        .carousel-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #ffffff;
+            color: #0F1E36;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .carousel-btn:hover {
+            transform: scale(1.08);
+            background-color: #ffffff;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+        }
+
+        .carousel-btn:active {
+            transform: scale(0.96);
+        }
+
+        /* About Text Content */
+        .about-text-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .about-heading {
+            font-family: "DM Serif Display", serif;
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            font-weight: 400;
+            color: #ffffff;
+            margin-bottom: 20px;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+        }
+
+        .about-paragraph {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(1rem, 1.2vw, 1.15rem);
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.94);
+            margin: 0;
+            max-width: 540px;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 868px) {
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .about-text-content {
+                align-items: center;
+            }
+
+            .about-paragraph {
+                max-width: 100%;
+            }
+
+            .about-photo-stack {
+                width: min(100%, 340px);
+            }
+        }
     </style>
 </head>
 
@@ -696,7 +843,46 @@
                 <p class="project-description">
                     Redesigned the Enterprise Solutions website to help users easily explore services and access information, resulting in a <mark class="highlight">75% improvement in usability</mark>.
                 </p>
+            </article>
         </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section reveal-element">
+        <div class="about-container">
+            <!-- Left Column: Interactive Polaroid Stack & Controls -->
+            <div class="about-photo-wrapper">
+                <div class="about-photo-stack">
+                    <div class="polaroid-card" data-index="0">
+                        <img src="abt 1.png" alt="Sneha Kuppili photo 1" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="1">
+                        <img src="abt 2.png" alt="Sneha Kuppili photo 2" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="2">
+                        <img src="abt 3.png" alt="Sneha Kuppili photo 3" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="3">
+                        <img src="abt 4.png" alt="Sneha Kuppili photo 4" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="4">
+                        <img src="abt 5.png" alt="Sneha Kuppili photo 5" class="polaroid-img">
+                    </div>
+                </div>
+                <div class="about-carousel-controls">
+                    <button id="about-prev-btn" class="carousel-btn" aria-label="Previous photo">←</button>
+                    <button id="about-next-btn" class="carousel-btn" aria-label="Next photo">→</button>
+                </div>
+            </div>
+
+            <!-- Right Column: About Me Text -->
+            <div class="about-text-content">
+                <h2 class="about-heading">Hi, I'm Sneha Kuppili!</h2>
+                <p class="about-paragraph">
+                    I’m a designer and builder interested in creating thoughtful digital experiences that bring together technology, creativity, and human-centered design.
+                </p>
+            </div>
+        </div>
+    </section>
 
     <!-- Footer Section -->
     <footer class="footer-section">
@@ -800,6 +986,57 @@
                 }, observerOptions);
 
                 revealElements.forEach(el => revealObserver.observe(el));
+            }
+
+            // About Section Polaroid Carousel
+            const polaroidCards = document.querySelectorAll('.polaroid-card');
+            const prevBtn = document.getElementById('about-prev-btn');
+            const nextBtn = document.getElementById('about-next-btn');
+
+            if (polaroidCards.length > 0) {
+                let activeIndex = 0;
+                const totalCards = polaroidCards.length;
+
+                // Relative transform slots matching reference composition
+                const slots = [
+                    { transform: 'translate(-50%, -50%) translate(0%, 0%) rotate(0deg)', zIndex: 5 },
+                    { transform: 'translate(-50%, -50%) translate(-12%, 8%) rotate(8deg)', zIndex: 4 },
+                    { transform: 'translate(-50%, -50%) translate(14%, 4%) rotate(-7deg)', zIndex: 3 },
+                    { transform: 'translate(-50%, -50%) translate(-18%, -8%) rotate(18deg)', zIndex: 2 },
+                    { transform: 'translate(-50%, -50%) translate(6%, -12%) rotate(-3deg)', zIndex: 1 }
+                ];
+
+                function updateStack() {
+                    polaroidCards.forEach((card, index) => {
+                        const slotIndex = (index - activeIndex + totalCards) % totalCards;
+                        const slot = slots[slotIndex];
+                        card.style.transform = slot.transform;
+                        card.style.zIndex = slot.zIndex;
+                    });
+                }
+
+                if (nextBtn) {
+                    nextBtn.addEventListener('click', () => {
+                        activeIndex = (activeIndex + 1) % totalCards;
+                        updateStack();
+                    });
+                }
+
+                if (prevBtn) {
+                    prevBtn.addEventListener('click', () => {
+                        activeIndex = (activeIndex - 1 + totalCards) % totalCards;
+                        updateStack();
+                    });
+                }
+
+                polaroidCards.forEach((card, index) => {
+                    card.addEventListener('click', () => {
+                        activeIndex = index;
+                        updateStack();
+                    });
+                });
+
+                updateStack();
             }
         });
     </script>
