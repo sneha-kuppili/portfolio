@@ -1360,41 +1360,44 @@
         }
 
         .footer-content {
-            width: min(calc(100% - 48px), 1200px);
+            width: min(calc(100% - 32px), 1200px);
             margin: 0 auto;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 64px;
+            gap: clamp(24px, 4vw, 64px);
             position: relative;
             z-index: 1;
-            padding: 0 0px;
+            padding: 0;
         }
 
         .footer-left-side {
             flex: 1;
+            min-width: 0;
             text-align: left;
-            margin-left: -80px;
+            margin-left: 0;
         }
 
         .footer-main-title {
             font-family: "DM Serif Display", serif;
-            font-size: clamp(1.6rem, 3vw, 2.5rem);
+            font-size: clamp(1.4rem, 2.5vw, 2.3rem);
             font-weight: 400;
             color: #0F1E36;
-            line-height: 1.15;
+            line-height: 1.25;
             letter-spacing: -0.01em;
             margin: 0;
             text-align: left;
+            overflow-wrap: break-word;
+            word-break: normal;
         }
 
         .footer-right-side {
             display: flex;
             align-items: flex-start;
             justify-content: flex-end;
-            gap: clamp(40px, 6vw, 80px);
+            gap: clamp(32px, 5vw, 80px);
             flex-shrink: 0;
-            margin-right: -80px;
+            margin-right: 0;
         }
 
         .footer-column {
@@ -1441,6 +1444,55 @@
             color: #4993C9;
         }
 
+        @media (max-width: 900px) {
+            .footer-section {
+                min-height: auto;
+                padding: 48px 24px;
+                background-position: center;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 36px;
+            }
+
+            .footer-left-side {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .footer-main-title {
+                font-size: clamp(1.4rem, 4.5vw, 2.2rem);
+                text-align: left;
+            }
+
+            .footer-right-side {
+                width: 100%;
+                justify-content: space-between;
+                gap: 32px;
+                margin-right: 0;
+            }
+
+            .footer-column {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-heading {
+                text-align: left;
+            }
+
+            .footer-links {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-link {
+                text-align: left;
+            }
+        }
+
         @media (max-width: 768px) {
             .footer-section {
                 min-height: auto;
@@ -1468,7 +1520,7 @@
         <a href="index.html" class="logo-sk">SK</a>
         <nav class="nav-menu">
             <a href="index.html#projects" class="nav-item">Projects</a>
-            <a href="index.html#about" class="nav-item">About</a>
+            <a href="about.html" class="nav-item">About</a>
             <a href="https://drive.google.com/file/d/1PqXSaQSqnJ7LRLtjwLkMOLVRuH7dHjAg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-item">Resume</a>
         </nav>
     </header>
@@ -2199,7 +2251,7 @@
                     <h3 class="footer-heading">Navigation</h3>
                     <ul class="footer-links">
                         <li><a href="index.html#projects" class="footer-link">Projects</a></li>
-                        <li><a href="index.html#about" class="footer-link">About</a></li>
+                        <li><a href="about.html" class="footer-link">About</a></li>
                         <li><a href="https://drive.google.com/file/d/1PqXSaQSqnJ7LRLtjwLkMOLVRuH7dHjAg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a></li>
                     </ul>
                 </div>

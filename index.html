@@ -252,7 +252,12 @@
             width: 100%;
         }
 
-        .project-card:last-child {
+        .project-card[data-published="false"] {
+            display: none !important;
+        }
+
+        .project-card:last-child,
+        .project-card[data-published="true"]:last-of-type {
             margin-bottom: clamp(60px, 8vw, 100px);
         }
 
@@ -477,7 +482,7 @@
             position: relative;
             width: 100%;
             min-height: 140px;
-            padding: 24px 24px;
+            padding: 32px 24px;
             display: flex;
             align-items: center;
             box-sizing: border-box;
@@ -489,41 +494,44 @@
         }
 
         .footer-content {
-            width: min(calc(100% - 48px), 1200px);
+            width: min(calc(100% - 32px), 1200px);
             margin: 0 auto;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 64px;
+            gap: clamp(24px, 4vw, 64px);
             position: relative;
             z-index: 1;
-            padding: 0 0px;
+            padding: 0;
         }
 
         .footer-left-side {
             flex: 1;
+            min-width: 0;
             text-align: left;
-            margin-left: -80px;
+            margin-left: 0;
         }
 
         .footer-main-title {
             font-family: "DM Serif Display", serif;
-            font-size: clamp(1.6rem, 3vw, 2.5rem);
+            font-size: clamp(1.4rem, 2.5vw, 2.3rem);
             font-weight: 400;
             color: #0F1E36;
-            line-height: 1.15;
+            line-height: 1.25;
             letter-spacing: -0.01em;
             margin: 0;
             text-align: left;
+            overflow-wrap: break-word;
+            word-break: normal;
         }
 
         .footer-right-side {
             display: flex;
             align-items: flex-start;
             justify-content: flex-end;
-            gap: clamp(40px, 6vw, 80px);
+            gap: clamp(32px, 5vw, 80px);
             flex-shrink: 0;
-            margin-right: -80px;
+            margin-right: 0;
         }
 
         .footer-column {
@@ -570,170 +578,52 @@
             color: #4993C9;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 900px) {
             .footer-section {
                 min-height: auto;
-                padding: 64px 24px;
+                padding: 48px 24px;
                 background-position: center;
             }
 
             .footer-content {
                 flex-direction: column;
                 align-items: flex-start;
-                gap: 40px;
+                gap: 36px;
+            }
+
+            .footer-left-side {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .footer-main-title {
+                font-size: clamp(1.4rem, 4.5vw, 2.2rem);
+                text-align: left;
             }
 
             .footer-right-side {
                 width: 100%;
-                justify-content: flex-end;
-                gap: 40px;
-            }
-        }
-
-        /* About Section & Polaroid Carousel */
-        .about-section {
-            background-color: #4993C9;
-            color: #ffffff;
-            padding: clamp(60px, 9vh, 110px) clamp(24px, 5vw, 80px);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .about-container {
-            max-width: 1150px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: clamp(40px, 6vw, 80px);
-            align-items: center;
-        }
-
-        /* Photo Stack Wrapper */
-        .about-photo-wrapper {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-        }
-
-        .about-photo-stack {
-            position: relative;
-            width: min(100%, 420px);
-            aspect-ratio: 4 / 3.4;
-            margin: 0 auto;
-        }
-
-        /* Polaroid Cards */
-        .polaroid-card {
-            position: absolute;
-            width: min(72%, 290px);
-            background: #ffffff;
-            padding: 10px 10px 38px 10px;
-            border-radius: 14px;
-            box-shadow: 0 16px 36px rgba(15, 30, 54, 0.2), 0 4px 10px rgba(15, 30, 54, 0.08);
-            top: 50%;
-            left: 50%;
-            transform-origin: center center;
-            transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), z-index 0.4s ease, box-shadow 0.3s ease;
-            cursor: pointer;
-            user-select: none;
-            will-change: transform;
-        }
-
-        .polaroid-card:hover {
-            box-shadow: 0 20px 42px rgba(15, 30, 54, 0.28), 0 6px 14px rgba(15, 30, 54, 0.14);
-        }
-
-        .polaroid-img {
-            width: 100%;
-            aspect-ratio: 1 / 1;
-            object-fit: cover;
-            border-radius: 6px;
-            display: block;
-            background-color: #f1f5f9;
-            pointer-events: none;
-        }
-
-        /* Carousel Navigation Buttons */
-        .about-carousel-controls {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 16px;
-            margin-top: clamp(20px, 4vh, 32px);
-        }
-
-        .carousel-btn {
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: #ffffff;
-            color: #0F1E36;
-            border: none;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            font-weight: 600;
-            cursor: pointer;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-            transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .carousel-btn:hover {
-            transform: scale(1.08);
-            background-color: #ffffff;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-        }
-
-        .carousel-btn:active {
-            transform: scale(0.96);
-        }
-
-        /* About Text Content */
-        .about-text-content {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .about-heading {
-            font-family: "DM Serif Display", serif;
-            font-size: clamp(2.2rem, 4vw, 3.2rem);
-            font-weight: 400;
-            color: #ffffff;
-            margin-bottom: 20px;
-            line-height: 1.15;
-            letter-spacing: -0.01em;
-        }
-
-        .about-paragraph {
-            font-family: "Plus Jakarta Sans", sans-serif;
-            font-size: clamp(1rem, 1.2vw, 1.15rem);
-            line-height: 1.7;
-            color: rgba(255, 255, 255, 0.94);
-            margin: 0;
-            max-width: 540px;
-        }
-
-        /* Responsive Breakpoints */
-        @media (max-width: 868px) {
-            .about-container {
-                grid-template-columns: 1fr;
-                gap: 40px;
-                text-align: center;
+                justify-content: space-between;
+                gap: 32px;
+                margin-right: 0;
             }
 
-            .about-text-content {
-                align-items: center;
+            .footer-column {
+                align-items: flex-start;
+                text-align: left;
             }
 
-            .about-paragraph {
-                max-width: 100%;
+            .footer-heading {
+                text-align: left;
             }
 
-            .about-photo-stack {
-                width: min(100%, 340px);
+            .footer-links {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-link {
+                text-align: left;
             }
         }
     </style>
@@ -746,7 +636,7 @@
         <a href="#" class="logo-sk">SK</a>
         <nav class="nav-menu">
             <a href="#projects" class="nav-item">Projects</a>
-            <a href="#about" class="nav-item">About</a>
+            <a href="about.html" class="nav-item">About</a>
             <a href="https://drive.google.com/file/d/1PqXSaQSqnJ7LRLtjwLkMOLVRuH7dHjAg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-item">Resume</a>
         </nav>
     </header>
@@ -769,9 +659,14 @@
     </section>
 
     <!-- Projects Section -->
+    <!--
+    PROJECT PUBLISHING:
+    data-published="true"  = visible on homepage
+    data-published="false" = hidden until case study is ready
+    -->
     <section id="projects" class="projects-section">
 
-            <article class="project-card">
+            <article class="project-card" data-published="true">
                 <a href="just-in-time.html" class="project-image-link" aria-label="Just in Time for Foster Youth Case Study">
                     <img src="PICJIT.png" alt="Just in Time for Foster Youth" class="project-image-placeholder">
                 </a>
@@ -789,7 +684,7 @@
                 </p>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" data-published="true">
                 <a href="speakeasy.html" class="project-image-link" aria-label="SpeakEasy Case Study">
                     <img src="speakeasypic.png?v=3" alt="Speakeasy" class="project-image-placeholder">
                 </a>
@@ -806,7 +701,7 @@
                 </p>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" data-published="false">
                 <img src="khan.png?v=2" alt="Khan Academy" class="project-image-placeholder">
                 <h2 class="project-title">Khan Academy</h2>
                 <div class="project-tags">
@@ -819,7 +714,20 @@
                 </p>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" data-published="false">
+                <img src="chrono.png?v=1" alt="CHRONO" class="project-image-placeholder">
+                <h2 class="project-title">CHRONO</h2>
+                <div class="project-tags">
+                    <span class="project-tag">Designathon</span>
+                    <span class="project-tag">VR</span>
+                    <span class="project-tag">AI</span>
+                </div>
+                <p class="project-description">
+                    What if you could feel time differently?
+                </p>
+            </article>
+
+            <article class="project-card" data-published="false">
                 <img src="ota.png?v=2" alt="Out the Archive Showcase Site" class="project-image-placeholder">
                 <h2 class="project-title">Out the Archive Showcase Site</h2>
                 <div class="project-tags">
@@ -832,7 +740,7 @@
                 </p>
             </article>
 
-            <article class="project-card">
+            <article class="project-card" data-published="false">
                 <img src="entsol pic.png?v=2" alt="Enterprise Solutions" class="project-image-placeholder">
                 <h2 class="project-title">Enterprise Solutions</h2>
                 <div class="project-tags">
@@ -845,44 +753,6 @@
                 </p>
             </article>
         </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section reveal-element">
-        <div class="about-container">
-            <!-- Left Column: Interactive Polaroid Stack & Controls -->
-            <div class="about-photo-wrapper">
-                <div class="about-photo-stack">
-                    <div class="polaroid-card" data-index="0">
-                        <img src="abt 1.png" alt="Sneha Kuppili photo 1" class="polaroid-img">
-                    </div>
-                    <div class="polaroid-card" data-index="1">
-                        <img src="abt 2.png" alt="Sneha Kuppili photo 2" class="polaroid-img">
-                    </div>
-                    <div class="polaroid-card" data-index="2">
-                        <img src="abt 3.png" alt="Sneha Kuppili photo 3" class="polaroid-img">
-                    </div>
-                    <div class="polaroid-card" data-index="3">
-                        <img src="abt 4.png" alt="Sneha Kuppili photo 4" class="polaroid-img">
-                    </div>
-                    <div class="polaroid-card" data-index="4">
-                        <img src="abt 5.png" alt="Sneha Kuppili photo 5" class="polaroid-img">
-                    </div>
-                </div>
-                <div class="about-carousel-controls">
-                    <button id="about-prev-btn" class="carousel-btn" aria-label="Previous photo">←</button>
-                    <button id="about-next-btn" class="carousel-btn" aria-label="Next photo">→</button>
-                </div>
-            </div>
-
-            <!-- Right Column: About Me Text -->
-            <div class="about-text-content">
-                <h2 class="about-heading">Hi, I'm Sneha Kuppili!</h2>
-                <p class="about-paragraph">
-                    I’m a designer and builder interested in creating thoughtful digital experiences that bring together technology, creativity, and human-centered design.
-                </p>
-            </div>
-        </div>
-    </section>
 
     <!-- Footer Section -->
     <footer class="footer-section">
@@ -908,7 +778,7 @@
                     <h3 class="footer-heading">Navigation</h3>
                     <ul class="footer-links">
                         <li><a href="#projects" class="footer-link">Projects</a></li>
-                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="about.html" class="footer-link">About</a></li>
                         <li><a href="https://drive.google.com/file/d/1PqXSaQSqnJ7LRLtjwLkMOLVRuH7dHjAg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a></li>
                     </ul>
                 </div>
@@ -964,7 +834,7 @@
 
             // Scroll Reveal Animation for Individual Project Elements (Animate Only Once)
             const revealElements = document.querySelectorAll(
-                '.project-image-placeholder, .project-title, .project-role, .project-tags, .project-description'
+                '.project-card[data-published="true"] .project-image-placeholder, .project-card[data-published="true"] .project-title, .project-card[data-published="true"] .project-role, .project-card[data-published="true"] .project-tags, .project-card[data-published="true"] .project-description'
             );
 
             if (prefersReducedMotion.matches || !('IntersectionObserver' in window)) {
@@ -986,57 +856,6 @@
                 }, observerOptions);
 
                 revealElements.forEach(el => revealObserver.observe(el));
-            }
-
-            // About Section Polaroid Carousel
-            const polaroidCards = document.querySelectorAll('.polaroid-card');
-            const prevBtn = document.getElementById('about-prev-btn');
-            const nextBtn = document.getElementById('about-next-btn');
-
-            if (polaroidCards.length > 0) {
-                let activeIndex = 0;
-                const totalCards = polaroidCards.length;
-
-                // Relative transform slots matching reference composition
-                const slots = [
-                    { transform: 'translate(-50%, -50%) translate(0%, 0%) rotate(0deg)', zIndex: 5 },
-                    { transform: 'translate(-50%, -50%) translate(-12%, 8%) rotate(8deg)', zIndex: 4 },
-                    { transform: 'translate(-50%, -50%) translate(14%, 4%) rotate(-7deg)', zIndex: 3 },
-                    { transform: 'translate(-50%, -50%) translate(-18%, -8%) rotate(18deg)', zIndex: 2 },
-                    { transform: 'translate(-50%, -50%) translate(6%, -12%) rotate(-3deg)', zIndex: 1 }
-                ];
-
-                function updateStack() {
-                    polaroidCards.forEach((card, index) => {
-                        const slotIndex = (index - activeIndex + totalCards) % totalCards;
-                        const slot = slots[slotIndex];
-                        card.style.transform = slot.transform;
-                        card.style.zIndex = slot.zIndex;
-                    });
-                }
-
-                if (nextBtn) {
-                    nextBtn.addEventListener('click', () => {
-                        activeIndex = (activeIndex + 1) % totalCards;
-                        updateStack();
-                    });
-                }
-
-                if (prevBtn) {
-                    prevBtn.addEventListener('click', () => {
-                        activeIndex = (activeIndex - 1 + totalCards) % totalCards;
-                        updateStack();
-                    });
-                }
-
-                polaroidCards.forEach((card, index) => {
-                    card.addEventListener('click', () => {
-                        activeIndex = index;
-                        updateStack();
-                    });
-                });
-
-                updateStack();
             }
         });
     </script>

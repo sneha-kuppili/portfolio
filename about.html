@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Sneha Kuppili</title>
+    <meta name="description"
+        content="About Sneha Kuppili - Product Designer & Builder creating thoughtful, human-centered digital experiences.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+            background-color: #4993C9;
+            color: #ffffff;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            line-height: 1.6;
+        }
+
+        /* Navigation Header — Exact Homepage Replica */
+        .header-container {
+            position: fixed;
+            top: 2.5vh;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(calc(100% - 48px), 950px);
+            height: 48px;
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(15, 30, 54, 0.12);
+            border-radius: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            z-index: 1000;
+            box-shadow: 0 8px 32px rgba(15, 30, 54, 0.04);
+        }
+
+        .logo-sk {
+            font-family: "DM Serif Display", serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: #0F1E36;
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-item {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #0F1E36;
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-item:hover {
+            opacity: 0.7;
+        }
+
+        /* Main About Page Container */
+        .about-page-main {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: clamp(120px, 15vh, 160px) clamp(24px, 5vw, 80px) clamp(80px, 10vh, 120px);
+            position: relative;
+            background-color: #4993C9;
+        }
+
+        .about-container {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(40px, 6vw, 80px);
+            align-items: center;
+        }
+
+        /* Photo Stack Wrapper & Chevrons */
+        .about-photo-wrapper {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
+
+        .about-photo-stack {
+            position: relative;
+            z-index: 1;
+            isolation: isolate;
+            width: min(100%, 420px);
+            aspect-ratio: 4 / 3.8;
+            margin: 0 auto;
+        }
+
+        /* Polaroid Cards */
+        .polaroid-card {
+            position: absolute;
+            width: min(76%, 300px);
+            background: transparent;
+            padding: 0;
+            border-radius: 0;
+            top: 44%;
+            left: 50%;
+            transform-origin: center center;
+            transition: transform 0.26s cubic-bezier(0.2, 0.9, 0.4, 1), filter 0.25s ease;
+            cursor: pointer;
+            user-select: none;
+            will-change: transform;
+            filter: drop-shadow(0 14px 28px rgba(15, 30, 54, 0.22));
+        }
+
+        .polaroid-card:hover {
+            filter: drop-shadow(0 20px 38px rgba(15, 30, 54, 0.32));
+        }
+
+        .polaroid-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            pointer-events: none;
+        }
+
+        /* Side Chevron Buttons */
+        .carousel-chevron {
+            position: absolute;
+            top: 44%;
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            border: none;
+            background: transparent;
+            box-shadow: none;
+            color: #0F1E36;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-size: 38px;
+            font-weight: 300;
+            line-height: 1;
+            cursor: pointer;
+            z-index: 100;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+            user-select: none;
+        }
+
+        .carousel-prev {
+            left: -52px;
+            transform: translateY(-50%);
+        }
+
+        .carousel-next {
+            right: -52px;
+            transform: translateY(-50%);
+        }
+
+        .carousel-prev:hover {
+            opacity: 0.7;
+            transform: translateY(-50%) translateX(-3px);
+        }
+
+        .carousel-next:hover {
+            opacity: 0.7;
+            transform: translateY(-50%) translateX(3px);
+        }
+
+        .carousel-prev:active,
+        .carousel-next:active {
+            opacity: 0.5;
+        }
+
+        /* About Text Content */
+        .about-text-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .about-heading {
+            font-family: "DM Serif Display", serif;
+            font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+            font-weight: 400;
+            color: #ffffff;
+            margin-bottom: 22px;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+        }
+
+        .about-paragraph {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: clamp(1.02rem, 1.2vw, 1.18rem);
+            line-height: 1.75;
+            color: rgba(255, 255, 255, 0.95);
+            margin: 0;
+            max-width: 540px;
+        }
+
+        /* Fullscreen Lightbox Modal */
+        .lightbox-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(12px) brightness(0.5);
+            -webkit-backdrop-filter: blur(12px) brightness(0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 99999;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+            padding: 80px 24px 24px 24px;
+            box-sizing: border-box;
+        }
+
+        .lightbox-overlay.is-open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .lightbox-media {
+            max-width: 92vw;
+            max-height: 90vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            background: transparent;
+            border-radius: 0;
+            box-shadow: none;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.4));
+        }
+
+        .lightbox-close {
+            position: fixed;
+            top: 20px;
+            left: 24px;
+            width: 44px;
+            height: 44px;
+            background: rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            border-radius: 50%;
+            font-size: 26px;
+            line-height: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 100000;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .lightbox-close:hover,
+        .lightbox-close:focus-visible {
+            background: rgba(255, 255, 255, 0.35);
+            transform: scale(1.08);
+            outline: 2px solid #ffffff;
+            outline-offset: 2px;
+        }
+
+        /* Footer Section — Exact Homepage Replica */
+        .footer-section {
+            position: relative;
+            width: 100%;
+            min-height: 140px;
+            padding: 32px 24px;
+            display: flex;
+            align-items: center;
+            box-sizing: border-box;
+
+            background-image: url("footer.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .footer-content {
+            width: min(calc(100% - 32px), 1200px);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: clamp(24px, 4vw, 64px);
+            position: relative;
+            z-index: 1;
+            padding: 0;
+        }
+
+        .footer-left-side {
+            flex: 1;
+            min-width: 0;
+            text-align: left;
+            margin-left: 0;
+        }
+
+        .footer-main-title {
+            font-family: "DM Serif Display", serif;
+            font-size: clamp(1.4rem, 2.5vw, 2.3rem);
+            font-weight: 400;
+            color: #0F1E36;
+            line-height: 1.25;
+            letter-spacing: -0.01em;
+            margin: 0;
+            text-align: left;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
+
+        .footer-right-side {
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-end;
+            gap: clamp(32px, 5vw, 80px);
+            flex-shrink: 0;
+            margin-right: 0;
+        }
+
+        .footer-column {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            text-align: right;
+        }
+
+        .footer-heading {
+            font-family: "DM Serif Display", serif;
+            font-size: 1.05rem;
+            font-weight: 400;
+            color: #0F1E36;
+            letter-spacing: 0.04em;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            text-align: right;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: flex-end;
+            text-align: right;
+        }
+
+        .footer-link {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #0F1E36;
+            text-decoration: none;
+            transition: color 0.2s ease, opacity 0.2s ease;
+            display: inline-block;
+            text-align: right;
+        }
+
+        .footer-link:hover {
+            color: #4993C9;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 900px) {
+            .footer-section {
+                min-height: auto;
+                padding: 48px 24px;
+                background-position: center;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 36px;
+            }
+
+            .footer-left-side {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .footer-main-title {
+                font-size: clamp(1.4rem, 4.5vw, 2.2rem);
+                text-align: left;
+            }
+
+            .footer-right-side {
+                width: 100%;
+                justify-content: space-between;
+                gap: 32px;
+                margin-right: 0;
+            }
+
+            .footer-column {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-heading {
+                text-align: left;
+            }
+
+            .footer-links {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-link {
+                text-align: left;
+            }
+        }
+
+        @media (max-width: 868px) {
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 44px;
+                text-align: center;
+            }
+
+            .about-text-content {
+                align-items: center;
+            }
+
+            .about-paragraph {
+                max-width: 100%;
+            }
+
+            .about-photo-stack {
+                width: min(100%, 340px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .carousel-prev {
+                left: -16px;
+            }
+
+            .carousel-next {
+                right: -16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Menu — Exact Homepage Replica -->
+    <header class="header-container">
+        <a href="index.html" class="logo-sk">SK</a>
+        <nav class="nav-menu">
+            <a href="index.html#projects" class="nav-item">Projects</a>
+            <a href="about.html" class="nav-item">About</a>
+            <a href="https://drive.google.com/file/d/1PqXSaQSqnJ7LRLtjwLkMOLVRuH7dHjAg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-item">Resume</a>
+        </nav>
+    </header>
+
+    <!-- Main About Page Content -->
+    <main class="about-page-main">
+        <div class="about-container">
+            <!-- Left Column: Interactive Polaroid Stack & Side Chevrons -->
+            <div class="about-photo-wrapper">
+                <div class="about-photo-stack">
+                    <!-- Left Chevron (Previous) -->
+                    <button id="about-prev-btn" class="carousel-chevron carousel-prev" aria-label="Previous photo">‹</button>
+
+                    <!-- Polaroid Cards -->
+                    <div class="polaroid-card" data-index="0">
+                        <img src="abt 1.png" alt="Sneha Kuppili photo 1" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="1">
+                        <img src="abt 2.png" alt="Sneha Kuppili photo 2" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="2">
+                        <img src="abt 3.png" alt="Sneha Kuppili photo 3" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="3">
+                        <img src="abt 4.png" alt="Sneha Kuppili photo 4" class="polaroid-img">
+                    </div>
+                    <div class="polaroid-card" data-index="4">
+                        <img src="abt 5.png" alt="Sneha Kuppili photo 5" class="polaroid-img">
+                    </div>
+
+                    <!-- Right Chevron (Next) -->
+                    <button id="about-next-btn" class="carousel-chevron carousel-next" aria-label="Next photo">›</button>
+                </div>
+            </div>
+
+            <!-- Right Column: About Me Text -->
+            <div class="about-text-content">
+                <h1 class="about-heading">Hi, I'm Sneha Kuppili!</h1>
+                <p class="about-paragraph">
+                    I’m a designer and builder interested in creating thoughtful digital experiences that bring together technology, creativity, and human-centered design.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Fullscreen Modal Overlay -->
+    <div id="lightbox-overlay" class="lightbox-overlay" aria-hidden="true">
+        <button id="lightbox-close" class="lightbox-close" aria-label="Close fullscreen view">&times;</button>
+        <img id="lightbox-media" class="lightbox-media" src="" alt="Fullscreen polaroid image">
+    </div>
+
+    <!-- Footer Section — Exact Homepage Replica -->
+    <footer class="footer-section">
+        <div class="footer-content">
+            <!-- Left Hand Side -->
+            <div class="footer-left-side">
+                <h2 class="footer-main-title">Thank you for stopping by ⋅°❀⋆.ೃ࿔*:･</h2>
+            </div>
+
+            <!-- Right Hand Side (Contact Me & Navigation side by side) -->
+            <div class="footer-right-side">
+                <!-- Column 1: Contact Me -->
+                <div class="footer-column">
+                    <h3 class="footer-heading">Contact Me</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com/in/snehakuppili" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+                        <li><a href="mailto:snehakuppili0@gmail.com" class="footer-link">Email</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Navigation -->
+                <div class="footer-column">
+                    <h3 class="footer-heading">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html#projects" class="footer-link">Projects</a></li>
+                        <li><a href="about.html" class="footer-link">About</a></li>
+                        <li><a href="https://drive.google.com/file/d/1PqXSaQSqnJ7LRLtjwLkMOLVRuH7dHjAg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Polaroid Carousel & Fullscreen Lightbox Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const polaroidCards = Array.from(document.querySelectorAll('.polaroid-card'));
+            const prevBtn = document.getElementById('about-prev-btn');
+            const nextBtn = document.getElementById('about-next-btn');
+
+            if (polaroidCards.length === 0) return;
+
+            const totalCards = polaroidCards.length;
+            let deck = [0, 1, 2, 3, 4];
+            let isAnimating = false;
+
+            // Stable resting transforms for each card index (0 to 4)
+            const fixedTransforms = [
+                'translate(-50%, -50%) translate(0%, 0%) rotate(0deg)',        // Card 0 (abt 1) - front center
+                'translate(-50%, -50%) translate(-12%, 8%) rotate(8deg)',     // Card 1 (abt 2) - offset left/down
+                'translate(-50%, -50%) translate(14%, 4%) rotate(-7deg)',      // Card 2 (abt 3) - offset right
+                'translate(-50%, -50%) translate(-18%, -8%) rotate(18deg)',    // Card 3 (abt 4) - offset upper-left
+                'translate(-50%, -50%) translate(6%, -12%) rotate(-3deg)'       // Card 4 (abt 5) - offset upper-right
+            ];
+
+            function initDeck() {
+                polaroidCards.forEach((card, index) => {
+                    card.style.transform = fixedTransforms[index];
+                });
+                updateZIndexes();
+            }
+
+            function updateZIndexes() {
+                deck.forEach((cardIndex, position) => {
+                    polaroidCards[cardIndex].style.zIndex = (totalCards - position) * 2;
+                });
+            }
+
+            // Next Chevron (›): ONLY top photo moves out & tucks behind stack
+            function moveNext() {
+                if (isAnimating) return;
+                isAnimating = true;
+
+                const topIndex = deck[0];
+                const topCard = polaroidCards[topIndex];
+                const baseTransform = fixedTransforms[topIndex];
+
+                // Phase 1: Move top card slightly sideways & downward
+                topCard.style.zIndex = '50';
+                topCard.style.transform = `${baseTransform} translate(80px, 30px) rotate(10deg)`;
+
+                // Phase 2: Quick slide (130ms), update deck order & lower z-index
+                setTimeout(() => {
+                    const outgoing = deck.shift();
+                    deck.push(outgoing);
+                    topCard.style.zIndex = '1';
+                    topCard.style.transform = baseTransform;
+                }, 130);
+
+                // Phase 3: Transition finishes (270ms) - finalize z-indexes and unlock animation
+                setTimeout(() => {
+                    updateZIndexes();
+                    isAnimating = false;
+                }, 270);
+            }
+
+            // Previous Chevron (‹): ONLY back photo moves out & comes to front
+            function movePrev() {
+                if (isAnimating) return;
+                isAnimating = true;
+
+                const backIndex = deck[deck.length - 1];
+                const backCard = polaroidCards[backIndex];
+                const baseTransform = fixedTransforms[backIndex];
+
+                // Phase 1: Move back card slightly sideways & upward
+                backCard.style.zIndex = '50';
+                backCard.style.transform = `${baseTransform} translate(-80px, -30px) rotate(-10deg)`;
+
+                // Phase 2: Quick slide (130ms), update deck order to bring back card to front
+                setTimeout(() => {
+                    const incoming = deck.pop();
+                    deck.unshift(incoming);
+                    backCard.style.zIndex = '50';
+                    backCard.style.transform = baseTransform;
+                }, 130);
+
+                // Phase 3: Transition finishes (270ms) - finalize z-indexes and unlock animation
+                setTimeout(() => {
+                    updateZIndexes();
+                    isAnimating = false;
+                }, 270);
+            }
+
+            // Chevron Event Listeners (Separated from photo click)
+            if (nextBtn) {
+                nextBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    e.preventDefault();
+                    moveNext();
+                });
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    e.preventDefault();
+                    movePrev();
+                });
+            }
+
+            initDeck();
+
+            // Lightbox Fullscreen View Implementation
+            const lightboxOverlay = document.getElementById('lightbox-overlay');
+            const lightboxMedia = document.getElementById('lightbox-media');
+            const lightboxClose = document.getElementById('lightbox-close');
+
+            function openLightbox(imageSrc, imageAlt) {
+                lightboxMedia.src = imageSrc;
+                lightboxMedia.alt = imageAlt || 'Fullscreen polaroid image';
+                lightboxOverlay.classList.add('is-open');
+                lightboxOverlay.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeLightbox() {
+                lightboxOverlay.classList.remove('is-open');
+                lightboxOverlay.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+            }
+
+            // Photo Click = Open Fullscreen Lightbox ONLY (Does not cycle deck)
+            polaroidCards.forEach((card) => {
+                card.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const img = card.querySelector('img');
+                    if (img) {
+                        openLightbox(img.src, img.alt);
+                    }
+                });
+            });
+
+            lightboxClose.addEventListener('click', closeLightbox);
+
+            lightboxOverlay.addEventListener('click', (e) => {
+                if (e.target === lightboxOverlay) {
+                    closeLightbox();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && lightboxOverlay.classList.contains('is-open')) {
+                    closeLightbox();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
