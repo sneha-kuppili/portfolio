@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 408" width="920" height="408" role="img" aria-labelledby="title desc">
+  <title id="title">How a consultant’s request becomes an approved project update</title>
+  <desc id="desc">Vercel hosts the React and TypeScript dashboard built with Vite. Node.js reads project context from Firebase, routes the request to one of five agents and calls the Gemini API. After validation and consultant review, Node.js saves approved changes to Firebase.</desc>
+  <defs>
+    <marker id="head" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1l5 3-5 3" fill="none" stroke="#4379a4" stroke-width="1.4" stroke-linecap="round"/>
+    </marker>
+    <style>
+      text { font: 16px 'Plus Jakarta Sans', Arial, sans-serif; fill: #334155; text-anchor: middle; }
+      .name { font-weight: 700; fill: #0f1e36; }
+      .line { stroke: #4379a4; stroke-width: 2; fill: none; marker-end: url(#head); }
+      .node { fill: white; stroke: #cbdbe9; }
+    </style>
+  </defs>
+  <rect width="920" height="408" rx="20" fill="#f5f9fc"/>
+  <path class="line" d="M223 96h24"/>
+  <path class="line" d="M447 96h24"/>
+  <path class="line" d="M671 96h24"/>
+  <path class="line" d="M796 169v65"/>
+  <path class="line" d="M697 312h-24"/>
+  <path class="line" d="M473 312h-24"/>
+  <path class="line" d="M249 312h-24"/>
+  <path class="line" stroke-dasharray="5 4" d="M124 239V204H572V175"/>
+  <text x="348" y="194">Approved changes inform the next request</text>
+  <g transform="translate(25 23)">
+    <rect width="198" height="146" rx="14" class="node"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">FRONTEND</text>
+    <text class="name" x="99" y="53">01 · Consultant UI</text>
+    <text x="99" y="80">React + TypeScript</text>
+    <text x="99" y="102">Built with Vite</text>
+    <text x="99" y="124">Hosted on Vercel</text>
+  </g>
+  <g transform="translate(249 23)">
+    <rect width="198" height="146" rx="14" class="node"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">BACKEND</text>
+    <text class="name" x="99" y="53">02 · Node.js</text>
+    <text x="99" y="80">Receive a request</text>
+    <text x="99" y="102">from a consultant’s</text>
+    <text x="99" y="124">task or dashboard.</text>
+  </g>
+  <g transform="translate(473 23)">
+    <rect width="198" height="146" rx="14" class="node"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">DATABASE</text>
+    <text class="name" x="99" y="53">03 · Firebase</text>
+    <text x="99" y="80">Load requirements,</text>
+    <text x="99" y="102">task assignments and</text>
+    <text x="99" y="124">approved decisions.</text>
+  </g>
+  <g transform="translate(697 23)">
+    <rect width="198" height="146" rx="14" class="node"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">NODE.JS BACKEND</text>
+    <text class="name" x="99" y="53">04 · Select agent</text>
+    <text x="99" y="80">Discovery · Research</text>
+    <text x="99" y="102">Planning · Engineering</text>
+    <text x="99" y="124">Management</text>
+  </g>
+  <g transform="translate(697 239)">
+    <rect width="198" height="146" rx="14" fill="#dceefa" stroke="#7cb2d9"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">AI MODEL</text>
+    <text class="name" x="99" y="53">05 · Gemini API</text>
+    <text x="99" y="80">Use project context</text>
+    <text x="99" y="102">and agent instructions</text>
+    <text x="99" y="124">to draft a response.</text>
+  </g>
+  <g transform="translate(473 239)">
+    <rect width="198" height="146" rx="14" class="node"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">NODE.JS BACKEND</text>
+    <text class="name" x="99" y="53">06 · Validate reply</text>
+    <text x="99" y="80">Check the structure</text>
+    <text x="99" y="102">and required fields</text>
+    <text x="99" y="124">before review.</text>
+  </g>
+  <g transform="translate(249 239)">
+    <rect width="198" height="146" rx="14" fill="#dceefa" stroke="#7cb2d9"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">REACT FRONTEND</text>
+    <text class="name" x="99" y="53">07 · Human review</text>
+    <text x="99" y="80">Consultants can edit,</text>
+    <text x="99" y="102">approve or reject</text>
+    <text x="99" y="124">the recommendation.</text>
+  </g>
+  <g transform="translate(25 239)">
+    <rect width="198" height="146" rx="14" class="node"/>
+    <text x="99" y="25" style="font-size:12px;font-weight:700;letter-spacing:1px;fill:#326b96">DATABASE</text>
+    <text class="name" x="99" y="53">08 · Firebase</text>
+    <text x="99" y="80">Node.js saves the</text>
+    <text x="99" y="102">approved changes</text>
+    <text x="99" y="124">to the project.</text>
+  </g>
+</svg>
