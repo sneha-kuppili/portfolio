@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="570" viewBox="0 0 960 570" color="#3979aa">
+    <title>Cornerstone AI Workspace concept</title>
+    <defs>
+        <linearGradient id="sky" x2="1" y2="1">
+            <stop stop-color="#e5f4ff"/>
+            <stop offset="1" stop-color="#80b6e2"/>
+        </linearGradient>
+        <filter id="shadow" x="-20%" y="-20%" width="140%" height="155%">
+            <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#12375d" flood-opacity=".2"/>
+        </filter>
+        <g id="task">
+            <rect width="110" height="60" rx="7" fill="white" stroke="#d6e2ed"/>
+            <path d="M12 14h20M12 45h54" stroke="#b2cde3" stroke-width="6" stroke-linecap="round"/>
+            <path d="M12 28h70" stroke="#839fb7" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="96" cy="44" r="7" fill="#c4d9ea"/>
+        </g>
+        <g id="board">
+            <rect width="640" height="294" rx="12" fill="#f4f8fc" stroke="#bfd3e3"/>
+            <path d="M12 0h78v294H12Q0 294 0 282V12Q0 0 12 0" fill="#c3d8e9"/>
+            <path d="M16 25h52M16 80h37M16 109h54M16 138h34M16 167h45M120 26h112" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+            <path d="M119 74h50M240 74h65M361 74h36" stroke="#abc5da" stroke-width="7" stroke-linecap="round"/>
+            <use href="#task" x="110" y="92"/><use href="#task" x="110" y="162"/>
+            <use href="#task" x="231" y="92"/><use href="#task" x="352" y="92"/><use href="#task" x="352" y="162"/>
+            <path d="M116 253h335" stroke="#cddfea" stroke-width="4"/>
+            <g fill="currentColor"><circle cx="116" cy="253" r="6"/><circle cx="242" cy="253" r="6"/><circle cx="367" cy="253" r="6"/></g>
+            <rect x="482" y="10" width="148" height="274" rx="10" fill="white"/>
+            <path d="M508 24q2 11 13 13-11 2-13 13-2-11-13-13 11-2 13-13" fill="currentColor"/>
+            <rect x="494" y="64" width="124" height="121" rx="8" fill="#e4eff8"/>
+            <path d="M533 37h57M508 85h65" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+            <path d="M508 110h90M508 127h68M508 162h40" stroke="#a5bfd4" stroke-width="6" stroke-linecap="round"/>
+            <rect x="495" y="242" width="121" height="30" rx="14" fill="#e4eff8"/>
+        </g>
+    </defs>
+    <rect width="960" height="570" fill="url(#sky)"/>
+    <g transform="translate(80 101.25) scale(1.25)" filter="url(#shadow)">
+        <use href="#board"/>
+    </g>
+</svg>

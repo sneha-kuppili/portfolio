@@ -1,0 +1,1031 @@
+CORNERSTONE AI WORKSPACE — ANNOTATED PORTFOLIO / CODEX CONTENT BRIEF
+
+Bracketed notes are production instructions, not public-facing copy. ESSENTIAL = prioritize; RECOMMENDED = add if time allows; OPTIONAL = skip if redundant. Use one consistent desktop UI and sample project. Videos should show real behavior where implemented and be labeled prototype simulations otherwise. Existing text is retained except the obsolete Flowspace name. Verify research counts, deployment duration, impact, architecture and testing claims before publishing; draft claims are not verified by this document.
+
+Overview : Cornerstone AI Workspace
+My role
+Product Designer & UX Engineer
+Organization
+Cornerstone Community Consultants
+Target users
+Consultants, designers and project managers
+Organization size
+~90 members
+Agentic AI for Technical Consulting Workflows
+Less time coordinating. More time creating.
+
+[HERO IMAGE — ESSENTIAL | Full-width, 16:9] A polished desktop screenshot of Cornerstone AI Workspace. Show a left project navigation, central Kanban board with realistic tasks and owners, and right AI agent panel with a pending approval. Use one fictional local business project consistently throughout the case study. Caption: Interactive workspace prototype. Place immediately below the subtitle, before the overview paragraphs.
+
+I designed an AI-powered workspace to streamline the product development lifecycle through specialized AI agents, shared project context, and human oversight.
+At Cornerstone Community Consultants, a 90-member pro bono consulting organization, my progression from Technical Consultant to VP of Technology exposed me to recurring inefficiencies in project planning, collaboration, and technical execution.
+I designed this system to transform fragmented workflows into a centralized, intelligent experience that reduces repetitive work, empowers consultants to work independently, and enables teams to deliver higher-quality solutions while keeping humans at the center of decision-making.
+
+Problem space 
+As a Technical Consultant, my partner and I relied on a combination of text messages, Google Docs, Zoom meeting summaries, and informal weekly planning to develop technical solutions for our client. Although these tools served individual purposes, they lacked continuity across the product development lifecycle.
+
+Client requirements were scattered across documents, responsibilities were negotiated manually, and project priorities frequently needed clarification. Even when introducing structured project management tools such as Jira, maintaining the system became an additional responsibility rather than a natural part of our workflow.
+
+When I transitioned into technical project management, I recognized that these challenges extended beyond my own team. Consultants with varying levels of technical experience encountered similar difficulties translating ambiguous requirements into actionable tasks, maintaining consistent development standards, and adapting to changing client needs.
+
+The underlying problem was not a lack of tools, but a lack of intelligent coordination between them.
+
+[IMAGE — OPTIONAL | Before-state collage] Show anonymized or recreated snippets of a meeting transcript, Google Doc requirements, text conversation, and weekly task checklist. Connect them with dashed arrows and label the manual handoffs. Mark recreated materials as illustrative.]
+
+Understanding the existing workflow
+I'd make this a visual section in your portfolio rather than another large paragraph.
+BEFORE CORNERSTONE AI WORKSPACE
+01
+Client discovery
+Meet with clients and gather requirements.
+Zoom · Handwritten notes
+02
+Requirements synthesis
+Manually consolidate notes and interpret client needs.
+Google Docs
+03
+Solution ideation
+Brainstorm solutions and validate assumptions with clients.
+Meetings · Google Docs
+04
+Project planning
+Break down requirements into weekly deliverables.
+Jira · Text messages
+05
+Design & development
+Divide responsibilities and independently implement solutions.
+Figma · GitHub · AI coding tools
+06
+Progress monitoring
+Manually review progress and resolve blockers.
+Biweekly PM check-ins
+Project context must be manually carried between every stage.
+
+[DIAGRAM — ESSENTIAL] Render the six existing workflow stages above as a horizontal journey map, with tool labels and small friction annotations under requirements synthesis, planning and monitoring. On mobile stack vertically. Build as HTML/CSS or SVG, not a screenshot of text.]
+
+
+Painpoints display this visually as well
+
+[LAYOUT — Six icon cards in a 3 × 2 grid; each card contains the following pain-point title and its existing description. No separate images needed.]
+ 
+
+
+Disconnected Project Information
+Client requirements, meeting notes, decisions, and deliverables were scattered across multiple platforms.
+Manual Project Planning
+Once a solution was identified, consultants had to manually create timelines, break down tasks, assign responsibilities, and establish weekly milestones.
+Varying Technical Experience
+Consultants with different skill levels required varying degrees of guidance, resulting in inconsistent development processes and deliverable quality.
+Changing Client Requirements
+Evolving client needs required consultants to manually reassess timelines, reprioritize tasks, and adjust implementation plans.
+Lack of Standardized Workflows
+Teams developed their own processes, making it difficult to maintain consistent standards, transfer knowledge, and efficiently onboard new consultants.
+Unreliable AI-Generated Work
+Standalone AI tools lacked consistent project context, often producing outputs that required significant human verification and refinement.
+
+A problem experienced at every level
+This is something unique to your case study that I would definitely include. It establishes the credibility of your insights.
+Individual contributor perspective
+Technical Consultant
+Experienced fragmented communication, ambiguous requirements, and inefficient task coordination firsthand while developing a backend solution for a client.
+Team-level perspective
+Technical Project Manager
+Recognized recurring workflow inefficiencies across multiple teams, including inconsistent development standards, unclear priorities, and repetitive guidance.
+Organizational perspective
+VP of Technology
+Identified an opportunity to standardize intelligent workflows across technical consulting and design, with the potential to expand into business consulting.
+
+[DIAGRAM — OPTIONAL] Three-step role progression: Technical Consultant → Technical Project Manager → VP of Technology. Under each role show the corresponding individual, team and organization-level insight. Use compact timeline cards.]
+
+Why existing solutions fell short
+This is especially important for Google because it establishes why you need agentic AI in the first place.
+Existing solution
+Limitation
+Google Docs
+Stores information but does not translate it into action.
+Jira
+Organizes tasks but requires manual creation and maintenance.
+Zoom AI summaries
+Captures meeting information without coordinating downstream work.
+Text messages
+Enables communication but fragments project context.
+Standalone AI coding tools
+Accelerates implementation but lacks shared organizational and project context unless explicitly supplied.
+
+
+The design opportunity
+HOW MIGHT WE
+How might we leverage agentic AI to transform fragmented consulting workflows into a cohesive, context-aware product development experience while maintaining human control?
+
+[LAYOUT] Display this as a large typographic question with generous whitespace. No image needed.]
+
+
+
+
+03. Project Impact we mightw ant toa dd thai at the beginning
+
+[LAYOUT — Move immediately below the overview as an impact-at-a-glance strip, but use only verified results. Until verified, label as intended impact and 5 hours/week as a target; do not state two quarters of deployment as fact.]
+ 
+Over two quarters, the workspace helped streamline technical consulting workflows, standardize development processes, and create more opportunities for meaningful, client-focused work.
+~5 hrs/week
+Reduced Manual Work
+Automated repetitive planning, task assignment, and foundational implementation, allowing consultants to focus on more complex work.
+2 quarters
+Workflow Integration
+Integrated AI-assisted workflows into technical consulting and design processes.
+Improved Deliverable Quality
+Enabled teams to dedicate more time to research, design iterations, and advanced technical solutions.
+Greater Consultant Independence
+Provided contextual guidance and actionable next steps, reducing reliance on project managers for routine decisions.
+Research methodology
+
+[LAYOUT — Three research-method metric cards, with survey, interview and stakeholder icons. Use actual participant counts only once confirmed; otherwise mark these numbers as proposed research sample sizes.]
+
+42
+Survey responses
+Understanding workflow inefficiencies and existing tool usage across consultants.
+7
+Consultant interviews
+Exploring individual experiences across different levels of technical expertise.
+2
+Stakeholder interviews
+Understanding client expectations and technology leadership priorities.
+Research objectives
+Identify the most time-consuming stages of the consulting lifecycle.
+Understand why existing project management tools were not consistently adopted.
+Explore how consultants currently use AI and where these tools fall short.
+Identify opportunities for automation without compromising deliverable quality.
+Understand how workflow inefficiencies affect consultants, leadership, and clients.
+Key research insights
+
+[LAYOUT] Five numbered insight cards, each pairing the research observation with its design opportunity. If there are actual anonymized survey responses or quotes, add one or two here; do not fabricate quotes or charts.]
+
+These are the findings I would investigate and validate, based on the experiences you described earlier.
+INSIGHT 01
+Managing work took time away from doing work.
+Consultants spent considerable time translating client requirements into timelines, weekly deliverables, and individual tasks before meaningful development could begin.
+Design opportunity: Automatically translate approved client requirements into actionable project plans.
+INSIGHT 02
+Project management tools became another task to manage.
+Maintaining task boards and updating project documentation introduced additional friction, discouraging consistent adoption of structured workflows.
+Design opportunity: Integrate intelligent project updates directly into consultants' existing development processes.
+INSIGHT 03
+AI tools were powerful but lacked project awareness.
+Consultants used AI coding assistants to accelerate development but had to repeatedly provide project context, client requirements, and technical constraints.
+Design opportunity: Establish shared project memory accessible to specialized AI agents.
+INSIGHT 04
+Consultants needed different levels of guidance.
+Varying levels of technical experience created inconsistencies in how consultants approached problems, requiring project managers to provide repetitive guidance and intervention.
+Design opportunity: Provide contextual, task-specific guidance that supports consultants at different experience levels.
+INSIGHT 05
+Faster AI-generated work did not always mean better work.
+AI-generated solutions could accelerate implementation but still required human verification to ensure technical accuracy, quality, and alignment with client expectations.
+Design opportunity: Embed human approval, quality checks, and transparent AI actions throughout the workflow.
+Understanding different stakeholder needs
+Stakeholder
+Primary need
+Technical consultants
+Clear next steps, contextual guidance, and less repetitive work.
+Designers
+Access to client requirements and consistent alignment with technical teams.
+Technical project managers
+Project visibility, consistent standards, and fewer routine interventions.
+VP of Technology
+Scalable workflows and consistent quality across consulting teams.
+Clients
+High-quality solutions that accurately reflect their business needs.
+
+Research synthesis
+The central opportunity was not simply to automate individual tasks, but to create continuity across the entire product development lifecycle.
+Consultants needed a system that understood their project context, translated decisions into actionable next steps, adapted to evolving requirements, and supported technical execution without introducing additional administrative work.
+These insights informed the design of a centralized, multi-agent workspace in which specialized AI agents collaborate through shared project context while consultants retain control over critical decisions.
+How I would visualize this on your portfolio
+FROM RESEARCH TO PRODUCT REQUIREMENTS
+
+[DIAGRAM — ESSENTIAL] Five rows with pain point on left, arrow, and feature on right. Use the exact pairs below. This should look like a traceability map, not a decorative illustration.]
+
+Manual project planning
+Automated task and timeline generation
+Disconnected information
+Persistent shared project context
+Inconsistent technical expertise
+Specialized AI agents
+Repetitive managerial intervention
+Contextual guidance and progress monitoring
+Unreliable AI outputs
+Human review and approval
+
+04. Product Strategy
+Moving beyond task management toward intelligent workflow orchestration.
+Traditional project management tools rely on users to manually create, organize, and maintain their workflows. While standalone AI tools accelerate individual tasks, they do not inherently coordinate work across the product development lifecycle.
+I designed a multi-agent system to bridge this gap, enabling specialized AI agents to operate within shared project context, coordinate responsibilities, and generate actionable outputs while maintaining human oversight.
+Why agentic AI?
+
+[LAYOUT] Render the existing comparison as a three-column matrix: traditional project management, generative AI, agentic AI. Highlight the agentic column subtly. No product screenshot required.]
+
+Traditional project management
+Organizes work
+Generative AI
+Responds to prompts
+Agentic AI
+Plans, coordinates and executes goal-oriented workflows
+Manual task creation
+Prompt-based task generation
+Context-aware task planning
+Manual progress updates
+On-demand recommendations
+Proactive progress monitoring
+Human-managed dependencies
+Isolated AI interactions
+Coordinated agent workflows
+Stored project information
+Provided conversational context
+Persistent shared project context
+
+Rather than introducing another tool for consultants to maintain, the goal was to reduce the administrative burden of managing projects while embedding intelligent assistance directly into their existing workflows.
+Product design principles
+
+[LAYOUT] Four compact icon cards in a 2 × 2 grid. Avoid additional illustrations.]
+
+Context-Aware Intelligence
+Agents operate with access to client requirements, project history, technical constraints, and previous decisions, reducing the need for repetitive prompting.
+Intelligent Automation
+Automate repetitive, time-consuming responsibilities such as requirement synthesis, task decomposition, timeline creation, and progress monitoring.
+Human-in-the-Loop
+Preserve consultant autonomy by requiring human review for critical decisions, technical implementations, and client-facing deliverables.
+Scalable Architecture
+Design modular, specialized agents that can be adapted across projects, teams, and eventually different consulting divisions.
+Defining the agent ecosystem
+
+Rather than relying on a single general-purpose AI assistant, I structured the system around specialized agents with distinct responsibilities throughout the consulting lifecycle.
+Human oversight across all agent workflows
+Proposed multi-agent system architecture
+
+[DIAGRAM — ESSENTIAL] Show six named agents surrounding a shared project context and orchestrator. Distinguish the orchestrator (routes requests and controls sequencing) from the shared data store (approved requirements and task history). Add a human approval gate before persistent changes. Use dashed outlines for proposed-only agents; solid outlines for implemented agents.]
+
+Agent
+Core responsibilities
+Discovery Agent
+Synthesizes meeting notes, extracts requirements, and identifies information gaps.
+Planning Agent
+Generates project timelines, task lists, dependencies, and milestones.
+Design Agent
+Translates requirements into user flows, design specifications, and UX recommendations.
+Engineering Agent
+Generates technical requirements, implementation strategies, and foundational code.
+Management Agent
+Monitors progress, identifies blockers, and recommends adjustments to project plans.
+Quality Assurance Agent
+Reviews deliverables against client requirements and flags potential inconsistencies.
+
+The agents share project context through a centralized system, allowing outputs from one stage to inform subsequent stages without requiring consultants to manually reconstruct information.
+Balancing automation and human control
+
+[LAYOUT] Three-column responsibility matrix: AI-led, AI-assisted, human-led. No screenshot needed.]
+
+One of the most important product decisions was determining which responsibilities should be automated and which should remain human-led.
+AI-led
+AI-assisted
+Human-led
+Meeting note synthesis
+Solution ideation
+Client relationships
+Task decomposition
+Technical implementation
+Final solution selection
+Progress summaries
+Design exploration
+Deliverable approval
+Documentation
+Risk identification
+Strategic decisions
+Dependency detection
+Timeline adjustments
+Client commitments
+
+The objective was not to replace consultants, but to eliminate unnecessary friction between their expertise and execution.
+05. User Flows
+Designing a collaborative experience between consultants and AI agents.
+I organized the experience around the existing consulting lifecycle rather than requiring consultants to adopt an entirely new process. AI assistance is embedded at key decision points, allowing consultants to transition naturally between discovery, planning, execution, and evaluation.
+01. End-to-end consulting workflow
+
+[DIAGRAM — ESSENTIAL] Horizontal swimlane or stepped flow showing human input, agent actions, review gates and approved project changes. Group the nine steps below into discovery, planning, execution and delivery. Use labels as well as color to differentiate actors.]
+
+Human action
+Agent action
+Review
+Human
+Create project
+Consultant enters client information and uploads meeting notes.
+Discovery Agent
+Synthesize client requirements
+Discovery Agent extracts goals, constraints and open questions.
+Human review
+Validate requirements
+Consultants clarify ambiguities and approve the project scope.
+Planning Agent
+Generate project roadmap
+Planning Agent creates milestones, tasks, dependencies and timelines.
+Human review
+Approve project plan
+Consultants review assignments and adjust priorities.
+Design + Engineering Agents
+Design & development
+Specialized agents assist consultants with implementation.
+Management Agent
+Monitor & adapt
+Identify blockers and recommend adjustments as requirements evolve.
+Quality Assurance Agent
+Review deliverables
+Check outputs against client requirements and technical standards.
+Human
+Approve & deliver
+Consultants validate the final solution before client delivery.
+This establishes the overarching experience. However, I would also showcase three more detailed interaction flows because they demonstrate the actual complexity of designing human-agent interactions.
+02. From client meeting to actionable project plan
+
+Scenario: A technical consultant has completed an initial discovery meeting with a local business and needs to translate the conversation into a structured development plan.
+REQUIREMENT SYNTHESIS & PROJECT PLANNING
+
+[VIDEO 01 — ESSENTIAL | 45–60 seconds | Real working workflow] Record a consultant pasting sample meeting notes, running Discovery Agent, inspecting extracted requirements and missing questions, editing and approving requirements, running Planning Agent, previewing generated tasks, then approving to populate the Kanban board. Keep the cursor visible and use short captions. Include a branch for clarification only if implemented. Place before the key design decision. Poster image: generated plan awaiting approval.]
+
+Key design decision: The system should identify missing information rather than confidently generate a project plan based on incomplete or ambiguous requirements.
+03. AI-assisted technical implementation
+Scenario: A consultant selects an assigned development task but needs assistance determining how to approach its implementation.
+CONTEXT-AWARE DEVELOPMENT
+
+[VIDEO 02 — RECOMMENDED | 20–30 seconds | Prototype demonstration if simulated] Open a specific Kanban task, show its linked requirement and tech stack, open Engineering Agent, display suggested steps and a short code example, edit or reject the output, and mark the task complete only after human confirmation. Poster image: task detail with contextual agent side panel.]
+
+01
+Select assigned task
+Consultant opens a task from the project board.
+02
+Retrieve relevant context
+Agent accesses requirements, technical stack and related tasks.
+03
+Generate implementation
+Agent proposes an approach, implementation steps and foundational code.
+04
+Review AI-generated output
+Consultant can inspect, edit, reject or regenerate the proposed implementation.
+05
+Validate implementation
+Quality checks identify potential errors and requirement mismatches.
+06
+Approve & update progress
+Consultant verifies the work and updates the task status.
+Key design decision: AI assistance should be embedded within the context of an assigned task, minimizing context switching and repetitive prompting while ensuring consultants remain responsible for implementation quality.
+04. Adapting to changing client requirements
+Scenario: During a follow-up meeting, a client introduces a new requirement that affects the existing development timeline.
+Human input
+New client requirement added
+Management Agent
+Analyze downstream impact
+Affected tasks
+Milestones
+Dependencies
+Planning Agent
+Propose revised project plan
+Human review
+Review proposed changes
+Approve
+Modify
+Reject
+Synchronize approved changes
+Update tasks, timelines and shared agent context.
+Key design decision: Agents can proactively identify the implications of changing requirements, but they should not independently alter approved project commitments.
+
+[VIDEO 03 — RECOMMENDED | 20–30 seconds | Prototype demonstration if simulated] Add a new requirement, show affected tasks and milestone changes, preview old vs new dates, then approve or reject the proposed revision. Finish with the updated board or unchanged board if rejected. Poster image: change-impact review dialog.]
+
+05. Designing for uncertainty and error recovery
+Unlike traditional software interactions, AI-generated outputs are probabilistic. I considered failure states alongside successful user flows to ensure the experience remained predictable, transparent, and recoverable.
+Potential failure
+UX response
+Insufficient project context
+Request clarification before proceeding.
+Incorrect AI-generated requirements
+Allow direct editing and regeneration.
+Conflicting agent recommendations
+Surface conflicting outputs for human resolution.
+Incorrect technical implementation
+Flag validation failures and provide revision options.
+Slow agent execution
+Display progress indicators and allow cancellation.
+Unapproved project changes
+Preview changes before modifying project data.
+AI service failure
+Preserve existing work and provide retry options.
+
+The experience prioritizes three qualities: visibility, controllability, and recoverability. Consultants should understand what agents are doing, maintain control over consequential actions, and recover when outputs do not meet expectations.
+
+[SCREENSHOT — ESSENTIAL] Three cropped states from the same agent panel: processing with meaningful stage labels, missing context with a clarification prompt, failed request with retry and preserved input. Use actual UI states; label mocked states as design explorations.]
+
+How I would lay these sections out in your portfolio
+Product Strategy
+User Flows
+Why agentic AI comparison
+End-to-end consulting workflow
+Four design principles
+Client meeting → project plan
+Agent ecosystem diagram
+AI-assisted implementation
+Agent responsibility matrix
+Changing client requirements
+Automation vs. human control
+Error handling and edge cases
+
+
+
+Some sections with UI
+
+[SECTION TO ADD — Final UI / Product Experience] Insert a full-width dashboard screenshot followed by a 2 × 2 gallery: requirements review, Kanban board, task detail with Engineering Agent, and timeline / approval queue. Give each screen one caption explaining the UX decision. Reuse the video poster frames instead of building extra screens.]
+
+Some sections w live demo
+
+[OPTIONAL DEMO LINK] Link to the working prototype only if it is deployed and safe to share. Otherwise use the recorded workflow above. Clearly distinguish real AI calls from simulated features.]
+
+
+
+
+System Architecture
+A modular, context-aware multi-agent system.
+I designed the architecture around a centralized project workspace that connects specialized AI agents, persistent project data, and human decision-making interfaces.
+The system separates the presentation, application logic, AI orchestration, and data layers to support maintainability, scalability, and the independent development of new agent capabilities.
+Technology Stack
+Technology
+Purpose
+React
+Interactive frontend and reusable UI components
+TypeScript
+Type safety, structured data, and component interfaces
+Tailwind CSS
+Consistent, responsive design system
+Node.js
+Backend logic and API management
+Gemini API
+AI reasoning, context processing, and generation
+Firebase Firestore
+Persistent project data and shared agent context
+Firebase Authentication
+User authentication and access management
+Vercel
+Application hosting and deployment
+GitHub
+Version control and collaborative development
+
+Architectural Layers
+
+[DIAGRAM — ESSENTIAL] Technical architecture: React/TypeScript UI → Node API → orchestration / role-specific prompts → Gemini; API reads project context from storage and validates structured output; human approval triggers a separate validated write. Show actual prototype stack (local storage if used), and label Firebase/authentication as proposed if not built. Never expose API keys.]
+
+Frontend Layer
+A centralized workspace where consultants can manage projects, interact with AI agents, review generated outputs, track deliverables, and approve proposed changes.
+Backend Layer
+Handles API requests, authentication, data validation, business logic, and communication between the frontend, database, and AI services.
+Agent Orchestration
+
+[DIAGRAM — RECOMMENDED] Sequence diagram with lanes for Consultant, UI, Backend/Orchestrator, Gemini and Storage. Show discovery request, validated response, human approval, planning request with approved context, second approval and task creation. Match the working video exactly.]
+ Layer
+Coordinates specialized AI agents, determines which agents are required for a workflow, manages execution order, and passes relevant context between agents.
+AI Agent Layer
+Consists of six specialized agents:
+Discovery Agent — requirement extraction and synthesis.
+Planning Agent — task decomposition, timelines, and dependencies.
+Design Agent — user flows, design requirements, and UX recommendations.
+Engineering Agent — technical planning and foundational code generation.
+Management Agent — progress monitoring, blockers, and scope adjustments.
+Quality Assurance Agent — requirement alignment and preliminary output verification.
+Data Layer
+Maintains persistent project information, approved requirements, task history, agent outputs, user decisions, and project documentation.
+Shared Project Context
+
+[DIAGRAM — OPTIONAL] One project context object in the center, with requirement IDs, notes, tasks and decisions feeding Discovery and Planning. Show approved outputs updating context only through an approval gate. May be combined with architecture diagram to avoid redundancy.]
+
+One of the central architectural decisions was to establish a shared source of truth across all agents.
+Rather than requiring consultants to repeatedly explain project requirements, each agent retrieves relevant information from a centralized project context, including:
+Client information and business objectives.
+Meeting notes and approved requirements.
+Technical stack and implementation constraints.
+Project timelines and dependencies.
+Assigned tasks and team responsibilities.
+Previous decisions and agent-generated outputs.
+Human feedback and approved revisions.
+This enables continuity across the product development lifecycle while reducing redundant prompting and inconsistent recommendations.
+Agent Orchestration
+Rather than allowing agents to communicate and execute independently without restrictions, I designed a centralized orchestration layer to manage their interactions.
+For example, when a consultant uploads new client meeting notes:
+The Discovery Agent extracts requirements and identifies missing information.
+The consultant reviews and approves the requirements.
+The Planning Agent retrieves the approved requirements and generates a structured project plan.
+The consultant reviews proposed tasks, milestones, and dependencies.
+Approved tasks populate the project dashboard.
+Design and Engineering Agents retrieve relevant context when assisting with individual tasks.
+The Quality Assurance Agent evaluates proposed outputs against approved requirements.
+This controlled execution model reduces unnecessary AI requests, prevents conflicting changes, and maintains human control over project decisions.
+Engineering Implementation
+Translating complex AI workflows into intuitive, maintainable interfaces.
+The engineering approach prioritizes reusable components, predictable application state, structured AI responses, and clear separation between AI-generated recommendations and approved project data.
+Component-Based Architecture
+
+[IMAGE — ESSENTIAL | Component sheet] Show real UI component variants: task card, agent panel, approval modal, priority/status chips, buttons and inputs. Annotate shared props and reusable states. Include an example of the same approval component used for requirements and tasks. Use screenshots or render the actual components.]
+
+The interface is structured around reusable components that maintain consistency across projects and agent interactions.
+Component
+Function
+Project Dashboard
+Centralized overview of project activity
+Kanban Board
+Task organization and progress tracking
+Task Card
+Task information, ownership, priority, and status
+Agent Panel
+Contextual interaction with specialized agents
+Agent Activity Log
+Visibility into agent actions and execution history
+Approval Modal
+Review, edit, approve, or reject AI-generated outputs
+Project Timeline
+Visual representation of milestones and dependencies
+Requirements Panel
+Management of approved client requirements
+Notification Center
+Project changes, blockers, and pending approvals
+Status Indicators
+Loading, completion, failure, and review states
+
+The modular component structure allows new agent capabilities to be introduced without redesigning the entire application.
+State Management
+
+[DIAGRAM — RECOMMENDED] Three-tier diagram for local UI state, shared React state and persistent project data. Annotate an actual example: selected task → pending AI proposal → approved task saved. Label localStorage vs Firestore accurately.]
+
+AI-powered workflows introduce additional complexity because generated outputs, user decisions, and project data can change asynchronously.
+I structured application state into three categories:
+Local UI State
+Manages temporary interface interactions such as selected tasks, open dialogs, filters, and form inputs.
+Shared Application State
+Maintains information used across components, including the active project, selected agent, user permissions, and workflow status.
+Persistent Project State
+Stores approved project requirements, tasks, milestones, agent outputs, and execution history in Firebase.
+React state and context support shared interface behavior, while Firebase provides persistent project storage and synchronized updates.
+API Integration
+
+[IMAGE — OPTIONAL] Small readable code excerpt showing the actual frontend fetch call and matching backend endpoint with server-side model call. Remove secrets. Use real code, not generated decorative code screenshots.]
+
+The frontend communicates with backend API endpoints to initiate agent workflows, retrieve project context, and manage generated outputs.
+Example API endpoints include:
+POST /api/agents/discovery
+POST /api/agents/planning
+POST /api/agents/design
+POST /api/agents/engineering
+POST /api/agents/management
+POST /api/agents/quality-assurance
+POST /api/approvals
+GET /api/projects/:projectId
+GET /api/projects/:projectId/activity
+API requests are processed server-side to protect credentials, validate inputs, verify user permissions, and control access to project information.
+Structured AI Outputs
+
+[IMAGE — ESSENTIAL] Side-by-side developer-focused visual: actual sanitized Planning Agent JSON on left, corresponding rendered task card and approval preview on right. Highlight title, priority, requirement ID and acceptance criteria in both. This is especially useful for UX engineering.]
+
+Instead of relying exclusively on conversational AI responses, agents generate structured outputs that can be translated directly into interactive UI components.
+For example, the Planning Agent returns task information containing:
+Task title and description.
+Suggested assignee or team role.
+Priority level.
+Estimated effort.
+Dependencies.
+Suggested deadline.
+Related client requirement.
+Acceptance criteria.
+Structured JSON responses allow AI-generated recommendations to populate task cards, timelines, and approval interfaces dynamically.
+Schema validation ensures that malformed or incomplete responses are handled before they reach the user interface or modify persistent project data.
+Database Structure
+
+[DIAGRAM — OPTIONAL] Simplified data relationship diagram: Project → Requirements / Tasks / Agent Runs / Approvals, with IDs linking a task to its originating requirement. Label proposed collections separately from implemented persistence.]
+
+The proposed data model separates information into collections for:
+Users
+Teams
+Projects
+Client Requirements
+Tasks
+Milestones
+Agent Runs
+Pending Approvals
+Project Activity
+Each project maintains references to its associated requirements, tasks, agent outputs, and team members.
+This structure supports persistent context, project-level access control, and traceability between client requirements and technical deliverables.
+Managing Asynchronous Agent Workflows
+
+[DIAGRAM — RECOMMENDED] State machine: Idle → Processing → Awaiting approval → Completed, with failure/retry and cancellation branches where supported. Show corresponding UI status examples. Do not claim queued or background processing if not implemented.]
+
+Agent workflows are represented through distinct execution states:
+Idle
+Queued
+Processing
+Awaiting approval
+Completed
+Failed
+Cancelled
+Each state corresponds to an appropriate interface response, ensuring users understand what the system is doing rather than encountering an unexplained loading screen.
+Where workflows require multiple agents, the interface communicates completed stages, active stages, and upcoming steps based on actual execution events.
+Technical Challenges
+Designing for the unpredictability of AI-powered systems.
+Unlike traditional deterministic software, AI-powered systems can introduce uncertainty in response quality, execution time, and interpretation of user intent. These challenges informed both the engineering architecture and interaction design.
+01. Agent Latency
+
+[SCREENSHOT OR SHORT CLIP — OPTIONAL] Actual loading panel showing active stage, completed stages and retry/cancel if supported. Reuse the error-state gallery; no new recording needed.]
+
+Challenge
+Multi-step agent workflows can introduce significant waiting times, particularly when several agents depend on one another's outputs.
+Design and engineering approach
+Execute independent agent tasks in parallel where appropriate.
+Run dependent workflows sequentially.
+Display meaningful execution progress.
+Allow consultants to continue working while supported background requests process.
+Retrieve only relevant project context to reduce unnecessary token usage.
+Provide cancellation, timeout, and retry mechanisms.
+The goal was to improve both actual system performance and perceived responsiveness.
+02. Inconsistent AI-Generated Outputs
+
+[SCREENSHOT — RECOMMENDED] A requirement with an unsupported assumption flagged, source excerpt displayed, and editable text. Show the corrected version after human review; use a clearly illustrative example if staged.]
+
+Challenge
+AI models may return incomplete, inaccurate, overly complex, or inconsistent recommendations.
+Design and engineering approach
+Use specialized prompts for individual agent responsibilities.
+Define structured output schemas.
+Validate generated responses before displaying or saving them.
+Ground recommendations in approved project requirements.
+Allow consultants to edit, reject, or regenerate outputs.
+Surface unsupported assumptions and missing information.
+Rather than treating AI-generated responses as authoritative, the system treats them as proposed contributions to the consulting workflow.
+03. Maintaining Project Context
+Challenge
+As projects evolve, agents may generate recommendations based on outdated requirements or incomplete information.
+Design and engineering approach
+Maintain a centralized source of approved project information.
+Retrieve relevant context before each agent invocation.
+Track changes to client requirements.
+Associate agent outputs with the requirement version used during generation.
+Flag potentially outdated recommendations.
+Update shared context following human-approved changes.
+This creates continuity between agent workflows and reduces inconsistencies across development stages.
+04. Coordinating Multiple Agents
+Challenge
+Specialized agents may produce overlapping recommendations or conflicting decisions.
+Design and engineering approach
+Establish clear responsibilities for each agent.
+Use centralized orchestration to manage dependencies.
+Pass structured outputs between agents.
+Restrict agents from directly modifying approved project information.
+Surface conflicting recommendations for human resolution.
+This design favors predictable coordination over unrestricted agent autonomy.
+05. Error Handling and Recovery
+
+[SCREENSHOT — REUSE] Use the failed request and retry state from the earlier gallery; caption how input and approved tasks are preserved.]
+
+Challenge
+API failures, invalid responses, network interruptions, and incomplete workflows can disrupt the consulting experience.
+Design and engineering approach
+Preserve existing project information when an agent fails.
+Retain completed stages of multi-step workflows.
+Provide contextual error messages.
+Allow users to retry failed stages without restarting the entire process.
+Prevent duplicate tasks or changes when requests are retried.
+Offer manual alternatives when AI services are unavailable.
+The objective was to ensure AI assistance enhances the existing workflow without becoming a dependency that prevents consultants from completing their work.
+Responsible AI
+Automating repetitive work without automating accountability.
+Responsible AI was a foundational product consideration. Because the system supports real client projects, inaccurate recommendations or unauthorized changes could negatively affect deliverable quality and client relationships.
+The product therefore prioritizes transparency, human oversight, privacy, and controlled autonomy.
+Human-in-the-Loop Decision-Making
+
+[SCREENSHOT — ESSENTIAL] Large crop of the approval modal with proposed tasks, editable fields, approve/reject actions, and clear pending status. Show that no task is added until approval. Reuse a still from Video 01.]
+
+AI agents generate recommendations and assist with execution, but consultants retain authority over consequential decisions.
+AI Agents Can
+Humans Must
+Extract proposed requirements
+Validate client requirements
+Suggest project timelines
+Approve project commitments
+Generate task assignments
+Confirm responsibilities
+Generate foundational code
+Review and test implementations
+Recommend scope adjustments
+Approve changes to project scope
+Flag quality concerns
+Validate final deliverables
+Draft client updates
+Approve external communications
+
+This establishes a clear boundary between AI assistance and human accountability.
+Transparency and Explainability
+
+[SCREENSHOT — RECOMMENDED] Agent activity log with agent name, status, source requirement, concise rationale, timestamp and human decision. Show source provenance, not hidden model reasoning.]
+
+Consultants should understand why an agent generated a particular recommendation and what information informed it.
+Agent-generated outputs include:
+The agent responsible for the recommendation.
+Relevant source requirements and project information.
+Key assumptions and identified information gaps.
+A summary of the proposed action.
+Potential effects on tasks and timelines.
+Execution history and approval status.
+An agent activity log provides visibility into previous actions, allowing consultants and project managers to understand how decisions evolved throughout a project.
+Controlled Agent Permissions
+Agents operate within defined permission boundaries.
+An agent can retrieve authorized project context and generate proposed changes, but consequential modifications require human approval. Agents cannot independently send client communications, deploy production code, or commit teams to new deliverables.
+Approved modifications are processed through validated backend actions rather than unrestricted database access.
+Privacy and Data Protection
+
+[LAYOUT] Compact checklist or permission boundary diagram only if helpful. Separate implemented controls from proposed production safeguards.]
+
+Because Cornerstone works with external businesses, client information must be handled carefully.
+The system design incorporates:
+Project-level access permissions.
+Secure server-side API credentials.
+Separation of client data across projects.
+Authentication and authorization checks.
+Minimization of sensitive information sent to AI services.
+Traceable records of approved project changes.
+Demonstration projects use synthetic or appropriately anonymized client information.
+Accessibility
+Making AI-assisted workflows accessible across different abilities and experience levels.
+Accessibility extends beyond visual compliance. The system should support consultants with different technical backgrounds, interaction preferences, and accessibility needs.
+The interface targets WCAG 2.2 AA accessibility principles.
+Visual Accessibility
+Maintain sufficient text and interface contrast.
+Avoid relying solely on color to communicate task status.
+Use consistent typography and visual hierarchy.
+Provide descriptive labels alongside icons.
+Support responsive layouts and browser zoom.
+Respect reduced-motion preferences.
+Keyboard Accessibility
+
+[SCREENSHOT — RECOMMENDED] Demonstrate visible focus on task card or approval button, keyboard-accessible status menu as an alternative to drag-and-drop, and labeled controls. Optional 10-second actual keyboard-only recording. Do not claim WCAG conformance without testing.]
+
+Support keyboard navigation across interactive components.
+Maintain logical focus order.
+Provide visible focus indicators.
+Allow keyboard-based interaction with dialogs and task management controls.
+Provide alternatives to drag-and-drop interactions.
+Restore focus appropriately when dialogs are closed.
+Screen Reader Accessibility
+Use semantic HTML elements.
+Provide accessible names for interactive controls.
+Communicate asynchronous agent status updates through appropriate live regions.
+Associate form fields with descriptive labels and error messages.
+Clearly communicate task status, priority, and approval requirements.
+Cognitive Accessibility
+
+[SCREENSHOT — OPTIONAL] Annotated agent output with plain-language summary and expandable technical details. Reuse task detail screen.]
+
+AI workflows can become overwhelming when users are presented with large amounts of information or unfamiliar technical terminology.
+To reduce cognitive load, the interface incorporates:
+Progressive disclosure of complex agent outputs.
+Clear action-oriented recommendations.
+Consistent interaction patterns across agents.
+Plain-language explanations.
+Structured task breakdowns.
+Contextual guidance for less-experienced consultants.
+Rather than expecting users to understand the underlying AI architecture, the interface communicates agent behavior through familiar product development workflows.
+Testing and Evaluation
+Evaluating both interface usability and AI workflow reliability.
+Testing an agentic AI system requires evaluating not only whether individual features function correctly, but also whether users can effectively collaborate with agents, understand their recommendations, and recover from unexpected behavior.
+Functional Testing
+
+[LAYOUT] Render the test cases as a compact table with additional Actual result and Status columns. Fill only from tests actually run. Optional screenshot of real test output or sanitized test log.]
+
+Test Scenario
+Expected Behavior
+Create a new project
+Project information is saved and displayed correctly.
+Upload client meeting notes
+Discovery Agent generates structured requirements.
+Generate a project plan
+Tasks and milestones reflect approved requirements.
+Approve AI-generated tasks
+Tasks populate the project board.
+Reject a recommendation
+Existing project data remains unchanged.
+Update client requirements
+Affected tasks and milestones are identified.
+Edit task information
+Updated information persists across sessions.
+Agent API failure
+Users receive an actionable error and retry option.
+Retry a failed request
+Duplicate tasks are not created.
+Unauthorized project access
+The request is denied.
+
+Usability Testing
+
+[IMAGE — OPTIONAL] Real anonymized usability session notes, task script or consented testing photo. If testing has not occurred, present the task list as a testing plan instead; no staged participant photographs.]
+
+Usability evaluation focuses on whether consultants can complete core workflows without unnecessary guidance or confusion.
+Representative tasks include:
+Create a project using client meeting notes.
+Review and correct AI-generated requirements.
+Generate and approve a project timeline.
+Complete an assigned task with Engineering Agent assistance.
+Update a project following a change in client requirements.
+Review and reject an inaccurate AI-generated recommendation.
+Evaluation metrics include:
+Task completion rate.
+Time on task.
+Number of errors.
+Requests for assistance.
+Ease of navigation.
+Understanding of agent behavior.
+Confidence in approving AI-generated changes.
+AI Output Evaluation
+
+[LAYOUT] Rubric table or scored example showing actual evaluation of one agent output against client requirements. Do not invent scores.]
+
+AI-generated outputs are evaluated separately from interface usability.
+Evaluation Criteria
+Description
+Requirement Alignment
+Does the output accurately reflect client needs?
+Completeness
+Does the output address the necessary requirements?
+Technical Accuracy
+Is the proposed implementation appropriate?
+Actionability
+Can consultants meaningfully act on the recommendation?
+Consistency
+Does the output align with previous project decisions?
+Human Correction
+How much editing is required before approval?
+
+This distinction is important because an intuitive interface does not necessarily guarantee reliable AI-generated work.
+Edge Case Testing
+Additional testing scenarios include:
+Missing or ambiguous client requirements.
+Conflicting project constraints.
+Invalid AI-generated responses.
+Outdated project context.
+Conflicting agent recommendations.
+Slow API responses.
+Interrupted workflows.
+Rejected project plans.
+Unauthorized modifications.
+Results and Product Impact
+Measuring whether intelligent automation creates more time for meaningful consulting work.
+The primary objective of the initiative was to reduce the time consultants spent organizing and coordinating work while improving project consistency, consultant independence, and deliverable quality.
+To evaluate the impact of the system, I defined a combination of quantitative and qualitative success metrics.
+Key Impact Metrics
+Metric
+Target or Measurement
+Weekly Time Savings
+Target of approximately 5 hours saved per consultant
+Project Planning Time
+Reduction in time spent creating timelines and tasks
+Consultant Independence
+Reduction in routine requests for managerial assistance
+Workflow Adoption
+Percentage of eligible consultants actively using the workspace
+Deliverable Quality
+Comparison of project reviews before and after implementation
+User Satisfaction
+Post-implementation survey ratings
+Client Satisfaction
+Client feedback on solution quality and alignment
+AI Output Quality
+Percentage of recommendations approved without significant revision
+
+Post-Implementation Survey
+
+[IMAGE — OPTIONAL] Screenshot of the actual survey form, cropped to a few representative questions; label it evaluation plan if not yet administered. Keep the full question list in a collapsible appendix.]
+
+Following the intended two-quarter implementation period, a follow-up survey would evaluate changes in consultant experiences, workflow efficiency, and perceptions of AI assistance.
+The evaluation would compare responses against the initial research survey where equivalent questions were available.
+Survey Questions
+Workflow Efficiency
+Before using the AI workspace, approximately how many hours per week did you spend planning, coordinating, and organizing project responsibilities?
+How many hours per week do you currently spend on these activities?
+The workspace helps me identify what I should work on next.
+Creating project timelines and assigning tasks has become easier.
+Project Organization
+I can easily locate relevant client requirements and project information.
+I have a clearer understanding of project priorities and responsibilities.
+The workspace helps my team adapt to changing client requirements.
+AI Assistance and Trust
+AI-generated recommendations are relevant to my project.
+The agents help me complete technical tasks more independently.
+I understand what actions the AI agents are performing.
+I feel in control of AI-generated decisions.
+Reviewing and correcting AI-generated outputs is straightforward.
+Overall Experience
+The workspace has improved my overall consulting experience.
+The workspace allows me to dedicate more time to meaningful technical or design work.
+I would recommend continuing to use this system for future consulting projects.
+Questions 3–15 use a five-point Likert scale ranging from Strongly Disagree to Strongly Agree.
+Open-Ended Questions
+Which agent or feature has been most valuable to your consulting workflow?
+What responsibilities have become easier since introducing the workspace?
+Describe a situation where an AI-generated recommendation was inaccurate or unhelpful.
+What improvements would make the workspace more useful?
+Pre- and Post-Implementation Comparison
+
+[CHART — ESSENTIAL ONCE DATA EXISTS] Two charts: paired horizontal bars for before/after weekly planning and coordination hours, and paired bars on a 1–5 scale for clarity, independence and satisfaction. Include sample sizes, measurement dates and whether respondents were matched. Until data exists, retain placeholders or label as planned metrics, not results.]
+
+Evaluation Area
+Before
+After
+Weekly coordination time
+[X hours]
+[X hours]
+Average project planning time
+[X hours]
+[X hours]
+Clarity of project responsibilities
+[X/5]
+[X/5]
+Ease of accessing project information
+[X/5]
+[X/5]
+Consultant independence
+[X/5]
+[X/5]
+Overall workflow satisfaction
+[X/5]
+[X/5]
+
+Quantitative Results
+
+[LAYOUT] Three or four large KPI cards with verified results and denominators: time saved, improved clarity, independence and recommendation rate. No fabricated values. If no follow-up data, use a target/evaluation plan layout.]
+
+[X] hours saved per week — Reduction in self-reported planning and coordination time.
+[X]% improvement in workflow satisfaction — Change in consultant satisfaction following implementation.
+[X]% of respondents — Reported improved clarity regarding project responsibilities.
+[X]% of respondents — Reported greater independence when completing technical tasks.
+[X]% of respondents — Recommended continued use of the workspace.
+[X] consultants — Participated in the post-implementation evaluation.
+Qualitative Impact
+
+[LAYOUT] Add two or three actual anonymized participant quotes if collected, grouped by impact theme. Otherwise present these as anticipated outcomes without quotation marks.]
+
+The qualitative evaluation focuses on four anticipated outcomes:
+More Time for Meaningful Work
+Consultants spend less time organizing responsibilities and more time developing, researching, and refining client solutions.
+Greater Consultant Independence
+Contextual AI guidance helps consultants approach unfamiliar technical tasks while maintaining ownership of their work.
+Consistent Product Development
+Structured requirements, task planning, and quality checks support more consistent development practices across consulting teams.
+Improved Managerial Visibility
+Project managers gain greater visibility into project progress, blockers, and upcoming deliverables without relying exclusively on manual check-ins.
+These themes should be validated through survey responses, follow-up interviews, and project review records.
+Future Iterations
+
+[DIAGRAM — OPTIONAL] Three-stage roadmap: core technical workflow → integrations and business consulting → organizational intelligence and advanced orchestration. Label all unbuilt capabilities as future work. Optional conceptual executive dashboard screenshot, explicitly labeled future concept.]
+
+Scaling intelligent workflows beyond individual consulting teams.
+The long-term vision extends beyond automating individual technical consulting projects toward creating reusable AI-powered infrastructure across the organization.
+01. Expansion into Business Consulting
+Introduce specialized agents for business consulting workflows, including market research, financial analysis, competitive analysis, and business strategy development.
+This would enable greater collaboration between technical and business consulting teams through shared project context.
+02. Third-Party Integrations
+Integrate the workspace with existing tools such as:
+GitHub for development activity and pull requests.
+Figma for design documentation and collaboration.
+Google Drive for project documentation.
+Zoom for meeting transcripts.
+Slack for communication and project updates.
+These integrations would reduce manual information transfer and provide agents with more relevant project context.
+03. Organizational Knowledge Base
+Develop a persistent knowledge base containing previous project documentation, technical standards, reusable solutions, and organizational best practices.
+Retrieval-augmented generation could enable agents to retrieve relevant information from previous projects, reducing repeated work and improving onboarding for new consultants.
+04. Advanced Agent Orchestration
+Expand the orchestration layer to support more complex workflows, including:
+Event-triggered agent execution.
+Automated dependency management.
+Parallel agent execution.
+Specialized agent tools.
+Multi-stage quality verification.
+Context retrieval across authorized project resources.
+These capabilities would allow agents to support increasingly complex product development workflows.
+05. Executive-Level Project Intelligence
+Introduce an organizational dashboard that provides leadership with visibility into:
+Active consulting projects.
+Upcoming milestones.
+Team resource allocation.
+Potential project risks.
+Agent utilization.
+Workflow efficiency.
+Deliverable quality trends.
+This would support more informed organizational decisions while reducing the manual effort required to oversee multiple consulting teams.
+06. Continuous AI Evaluation
+Establish a feedback system that captures user corrections, rejected recommendations, recurring agent failures, and output quality trends.
+These insights could inform prompt improvements, context retrieval strategies, and agent-specific evaluation criteria.
+Final Reflection
+
+[IMAGE — OPTIONAL] Closing screenshot of the populated board and approved workflow, reused from hero or Video 01. Prefer a concise reflection without an additional image if the page is long.]
+
+This project explores a broader question beyond workflow automation: how can AI agents become meaningful collaborators throughout the product development lifecycle?
+By combining human-centered design, modular engineering, shared project context, and controlled agent orchestration, I designed a system that prioritizes both productivity and accountability.
+The most important consideration was not maximizing automation, but identifying where automation creates meaningful value while preserving human expertise, creativity, and decision-making.
+The initiative demonstrates how agentic AI can be integrated into existing organizational workflows to support more efficient, consistent, and scalable product development.
+
